@@ -33,7 +33,6 @@ __mehr_afz_1,فرقان الحق,Furqan ul Haq,,,mehr_afzal,26,,False
 child_mehr_afz_1,کامران,Kamran,,,mehr_afzal,26,,False
 mehr_maqbool,محمد مقبول,Mehr Maqbool,,,noor_zaman_kk,25,,False
 samiullah,سمیع اللہ,Samiullah,,,mehr_maqbool,26,,False
-rehan,ریحان,Rehan,,,samiullah,27,,False
 mehr_fazil,محمد فاضل,Mehr Fazil,,,noor_zaman_kk,25,,False
 talha,طلحہ,Talha,,,mehr_fazil,26,,False
 __noor_zaman_k,محمد آصف,Muhammad Asif,,,noor_zaman_kk,25,,False
@@ -64,7 +63,6 @@ sarfaraz_gz,سرفراز,Sarfaraz,,,gulzar,25,,False
 shahid_gz,شاہد,Shahid,,,gulzar,25,,False
 mohsin_gz,محسن,Mohsin,,,shahid_gz,26,,False
 yasir_gz,یاسر,Yasir,,,gulzar,25,,False
-child_gulzar,محسن,Mohsin,,,gulzar,25,,False
 bhildar,بھلدار,Bhildar,,,mirza_5040,24,,False
 maroof,معروف,Maroof,,,bhildar,25,,False
 abdul_razzaq_mz,عبدالرزاق,Abdul Razzaq,,,mirza_5040,24,,False
@@ -78,20 +76,16 @@ nazir_muhammad_fm,نذیر محمد,Nazir Muhammad,,,faqir_muhammad_sa,25,,False
 bunyad_gul,بہادرگل,Bunyaad Gul,,,nazir_muhammad_fm,26,,False
 hamza_gul,حمزہ گل,Hamza Gul,,,bunyad_gul,27,,False
 hammad_gul,حماد گل,Hammad Gul,,,bunyad_gul,27,,False
-raza_muhammad_fm,رضا محمد,Raza Muhammad,,,faqir_muhammad_sa,25,,False
+raza_muhammad_fm,رضا محمد,Raza Muhammad,,,faqir_muhammad_sa,25,,True
 bashir_muhammad_fm,بشیر محمد,Bashir Muhammad,,,faqir_muhammad_sa,25,,False
 naveed_rehman_fm,نوید الرحمن,Naveed-ur-Rehman,,,bashir_muhammad_fm,26,,False
 abdul_rashid_fm,عبدالرشید,Abdul Rashid,,,bashir_muhammad_fm,26,,False
 atif_bashir,عاطف بشیر,Atif Bashir,,,bashir_muhammad_fm,26,,False
 __bashir_muham,محمد الیاس,Muhammad Ilyas,,,bashir_muhammad_fm,26,,False
 syed_alam_sa,فیض عالم,Syed Alam,5042,,sair_alam,24,,False
-muhammad_riaz_sa,محمد ریاض,Muhammad Riaz,,,syed_alam_sa,25,,False
-muhammad_siddique_sa,محمد صدیق,Muhammad Siddique,,,syed_alam_sa,25,,False
-muhammad_rashid_sa,محمد راشد,Muhammad Rashid,,,syed_alam_sa,25,,False
-muhammad_rafiq_sa,محمد رفیق,Muhammad Rafiq,,,muhammad_rashid_sa,26,,False
-aziz_rehman_sa,عزیز الرحمن,Aziz-ur-Rehman,,,syed_alam_sa,25,,False
-muhammad_farid_sa,محمد فرید,Muhammad Farid,,,syed_alam_sa,25,,False
-muhammad_shafiq_sa,محمد شفیق,Muhammad Shafiq,,,muhammad_farid_sa,26,,False
+muhammad_ashraf_fm,محمد اشرف,Muhammad Ashraf,,,syed_alam_sa,25,,True
+muhammad_akram_fm,محمد اکرم,Muhammad Akram,,,syed_alam_sa,25,,True
+muhammad_saleem_fm,محمد سلیم,Muhammad Saleem,,,syed_alam_sa,25,,True
 faiz_alam_5047,سید عالم,Faiz Alam,5047,,sair_alam,24,,False
 khawaja_muhammad_fa,خواجہ محمد,Khawaja Muhammad,,,faiz_alam_5047,25,,False
 muhammad_anwar_fa,محمد افسر,Muhammad Anwar,,,khawaja_muhammad_fa,26,,False
@@ -119,40 +113,50 @@ faqir_muhammad,فقیر محمد,Faqir Muhammad,,,noor_muhammad,24,گورگی س
 hafiz_nazir,حافظ نذیر احمد,Hafiz Nazir Ahmed,,,faqir_muhammad,25,,False
 zahir_muhammad,ظہور محمد,Zahoor Muhammad,,,faqir_muhammad,25,,False
 tanveer_ahmed_fm,تنویر احمد,Tanveer Ahmed,,,faqir_muhammad,25,,False
-bilal_usman,محمد بلال عثمان,Muhammad Bilal Usman,,,faqir_muhammad,25,,False
+bilal_usman,محمد بلال,Muhammad Bilal,,,faqir_muhammad,25,,False
+usman_fm,عثمان,Usman,,,faqir_muhammad,25,,False
 azam_din,اعظم دین,Azam Din bin Nadir,5044,کلاگان جبل,nadir,23,گورگی سے اونچی بیلہ,False
 muhammad_khan_ad,محمد خان,Muhammad Khan,5045,,azam_din,24,,False
-mir_sultan,میر سلطان,Mir Sultan,5046,,muhammad_khan_ad,25,,False
-abdul_jabbar_ms,عبدالجبار,Abdul Jabbar,,,mir_sultan,26,,False
-banaras,بنارس,Banaras,,,abdul_jabbar_ms,27,,False
-muhammad_abid,محمد عابد,Muhammad Abid,,,banaras,28,,False
-kand_khan,کاند خان,Kand Khan,5046,,muhammad_khan_ad,25,,False
-kamal_khan_ad,کالا خان,Kamal Khan,,,kand_khan,26,,False
-muhammad_arshad,محمد ارشد,Muhammad Arshad,,,kamal_khan_ad,27,,False
-muhammad_asghar,محمد اصغر,Muhammad Asghar,,,kamal_khan_ad,27,,False
+mir_sultan,میر سلطان,Mir Sultan,5046,ملتان جلال,muhammad_khan_ad,25,,False
+shaukat_zaman,شوکت زمان,Shaukat Zaman,,,mir_sultan,26,,False
+mujtaba_ms,مجتبیٰ,Mujtaba,,,shaukat_zaman,27,,False
+habib_rehman_ms,حبیب الرحمن,Habib-ur-Rehman,,,mir_sultan,26,,False
+zia_muhammad,ضیاء محمد,Zia Muhammad,,,habib_rehman_ms,27,,False
+muhammad_amir_ms,محمد امیر,Muhammad Amir,,,habib_rehman_ms,27,,False
+khalil_rehman,خلیل الرحمن,Khalil-ur-Rehman,,,mir_sultan,26,,False
+muhammad_shoaib,محمد شعیب,Muhammad Shoaib,,,khalil_rehman,27,,False
+muhammad_azam,محمد اعظم,Muhammad Azam,,,khalil_rehman,27,,False
+muhammad_usman_ms,محمد عثمان,Muhammad Usman,,,khalil_rehman,27,,False
+sabir_zaman,صابر زمان,Sabir Zaman,,,mir_sultan,26,,False
+muhammad_idrees,محمد ادریس,Muhammad Idrees,,,sabir_zaman,27,,False
+muhammad_siddique_ms,محمد صدیق,Muhammad Siddique,,,sabir_zaman,27,,False
+abdul_jabbar_ms,عبدالجبار,Abdul Jabbar,,,muhammad_khan_ad,25,,False
+banaras,بنارس,Banaras,,,abdul_jabbar_ms,26,,False
+muhammad_abid,محمد عابد,Muhammad Abid,,,banaras,27,,False
+sajid_muhammad_w,ساجد محمد,Sajid Muhammad,,,banaras,27,,False
+khaliq_ad,خالق,Khaliq,,,abdul_jabbar_ms,26,,False
+waris,وارث,Waris,,,abdul_jabbar_ms,26,,False
+abdul_malik,عبدالمالک,Abdul Malik,,,abdul_jabbar_ms,26,,False
+muhammad_arif,محمد عارف,Muhammad Arif,,,abdul_jabbar_ms,26,,False
+kamal_khan_ad,کالا خان,Kamal Khan,,,muhammad_khan_ad,25,,False
+muhammad_arshad,محمد ارشد,Muhammad Arshad,,,kamal_khan_ad,26,,False
+muhammad_asghar,محمد اصغر,Muhammad Asghar,,,kamal_khan_ad,26,,False
+abdul_rehman_kz2,عبدالرحمن بن محمد خان,Abdul Rehman,,,muhammad_khan_ad,25,,False
+muhammad_rizwan_ar,محمد رضوان,Muhammad Rizwan,,,abdul_rehman_kz2,26,,False
+farman_ali,فرمان علی,Farman Ali,,,abdul_rehman_kz2,26,,False
 khyber_zaman,خیبر زمان,Khyber Zaman,5047,,muhammad_khan_ad,25,,False
-abdul_rehman_kz2,عبدالرحمن بن محمد خان,Abdul Rehman,,,khyber_zaman,26,,False
-muhammad_rizwan_ar,محمد رضوان,Muhammad Rizwan,,,abdul_rehman_kz2,27,,False
-farman_ali,فرمان علی,Farman Ali,,,abdul_rehman_kz2,27,,False
-khaibar_zaman_bk,خیبر زمان بن محمد خان,Khaibar Zaman,,,khyber_zaman,26,,False
-nabeel_ahmed_kz,نبیل احمد,Nabeel Ahmed,,,khaibar_zaman_bk,27,,False
-shakeel_ahmed_kz,شکیل احمد,Shakeel Ahmed,,,khaibar_zaman_bk,27,,False
-nazeer_ahmed_kz,نذیر احمد,Nazeer Ahmed,,,khaibar_zaman_bk,27,,False
-muhammad_ibrar,محمد ابرار,Muhammad Ibrar,,,khaibar_zaman_bk,27,,False
-anwar_zaman_kz,انور زمان,Anwar Zaman,,,khaibar_zaman_bk,27,,False
-muhammad_shabbir,محمد شبیر,Muhammad Shabbir,,,khaibar_zaman_bk,27,,False
-abdul_rehman_kz,عبدالرحمن,Abdul Rehman,5047,,khyber_zaman,26,,False
-muhammad_arif,محمد عارف,Muhammad Arif,,,abdul_rehman_kz,27,,False
-abdul_malik,عبدالمالک,Abdul Malik,,,abdul_rehman_kz,27,,False
-khaliq_ad,خالق,Khaliq,,,abdul_rehman_kz,27,,False
-waris,وارث,Waris,,,abdul_rehman_kz,27,,False
-sajid_muhammad_w,ساجد محمد,Sajid Muhammad,,,waris,28,,False
+nabeel_ahmed_kz,نبیل احمد,Nabeel Ahmed,,,khyber_zaman,26,,False
+shakeel_ahmed_kz,شکیل احمد,Shakeel Ahmed,,,khyber_zaman,26,,False
+nazeer_ahmed_kz,نذیر احمد,Nazeer Ahmed,,,khyber_zaman,26,,False
+muhammad_ibrar,محمد ابرار,Muhammad Ibrar,,,khyber_zaman,26,,False
+anwar_zaman_kz,انور زمان,Anwar Zaman,,,khyber_zaman,26,,False
+muhammad_shabbir,محمد شبیر,Muhammad Shabbir,,,khyber_zaman,26,,False
+haider_zaman_az,حیدر زمان,Haider Zaman,,,muhammad_khan_ad,25,,False
+raees_ahmed,رئیس احمد,Raees Ahmed,,,haider_zaman_az,26,,False
+sajjad_ahmed,سجاد احمد,Sajjad Ahmed,,,haider_zaman_az,26,,False
 aziz_rehman_ad,عزیز الرحمن,Aziz-ur-Rehman,5047,,muhammad_khan_ad,25,,False
 waqar_ahmed,وقار احمد,Waqar Ahmed,,,aziz_rehman_ad,26,,False
 nisar_ahmed_az,نثار احمد,Nisar Ahmed,,,aziz_rehman_ad,26,,False
-haider_zaman_az,حیدر زمان,Haider Zaman,,,aziz_rehman_ad,26,,False
-raees_ahmed,رئیس احمد,Raees Ahmed,,,haider_zaman_az,27,,False
-sajjad_ahmed,سجاد احمد,Sajjad Ahmed,,,haider_zaman_az,27,,False
 sher_khan,شیر خان,Sher Khan,5045,,azam_din,24,,False
 ali_zaman_sk,علی زمان,Ali Zaman,,,sher_khan,25,,False
 mir_zaman_sk,میر زمان,Mir Zaman,,,ali_zaman_sk,26,,False
@@ -164,12 +168,16 @@ muhammad_jameel_sk,محمد جمیل,Muhammad Jameel,,,khan_muhammad_sk,26,,Fals
 muhammad_saeed_sk,محمد سعید,Muhammad Saeed,,,khan_muhammad_sk,26,,False
 muhammad_manzoor_sk,محمد منظور,Muhammad Manzoor,,,khan_muhammad_sk,26,,False
 bostan_khan,بوشان خان,Boshan Khan,5044,,azam_din,24,,False
-gul_zaman_bk,گل زمان,Gul Zaman,,,bostan_khan,25,,False
+muhammad_zaman_bstn,محمد زمان,Muhammad Zaman,,,bostan_khan,25,,False
+miskin_bstn,مسکین,Miskin,,,muhammad_zaman_bstn,26,,False
+gulistan_bstn,گلستان,Gulistan,,,bostan_khan,25,,False
+muhammad_irshad_bstn,محمد ارشاد,Muhammad Irshad,,,gulistan_bstn,26,,False
+samundar_khan,سمندر خان,Samundar Khan,,,azam_din,24,,False
+khani_zaman_ad,خانی زمان,Khani Zaman,,,samundar_khan,25,,True
+mir_zaman_ad,میر زمان,Mir Zaman,,,samundar_khan,25,,True
+gul_zaman_bk,گل زمان,Gul Zaman,,,samundar_khan,25,,False
 riaz_bk,ریاض,Riaz,,,gul_zaman_bk,26,کھلہ بٹ گاؤں,False
 ishaq_bk,اسحاق,Ishaq,,,gul_zaman_bk,26,کھلہ بٹ گاؤں,False
-samundar_khan,سمندر خان,Samundar Khan,,,azam_din,24,,False
-khani_zaman_ad,خانی زمان,Khani Zaman,,,samundar_khan,25,,False
-mir_zaman_ad,میر زمان,Mir Zaman,,,samundar_khan,25,,False
 khushi_muhammad,خوشی محمد,Khushi Muhammad,5048,,nadir,23,,False
 kamil_khan,کامل خان,Kamil Khan,,,khushi_muhammad,24,,True
 ghaffar_muhammad,غفار محمد,Ghaffar Muhammad,,,khushi_muhammad,24,,False
@@ -180,24 +188,29 @@ ijaz_ahmed,اعجاز احمد,Ijaz Ahmed,,,ghaffar_muhammad,25,,False
 mehr_irshad_km,مہر ارشاد,Mehr Irshad,,,ghaffar_muhammad,25,,False
 sattar_muhammad,ستار محمد,Sattar Muhammad,,,ghaffar_muhammad,25,,False
 muhammad_ali_nadir,محمد علی,Muhammad Ali,5048,,nadir,23,,False
+abdul_rehman_man,عبدالرحمن,Abdul Rehman,,,muhammad_ali_nadir,24,,False
+muhammad_iqbal_man,محمد اقبال,Muhammad Iqbal,,,abdul_rehman_man,25,,False
+manzoor_man,منظور,Manzoor,,,muhammad_iqbal_man,26,,False
+ahmad_ali_man,احمد علی,Ahmad Ali,,,manzoor_man,27,,False
+anas_ali_man,انس علی,Anas Ali,,,manzoor_man,27,,False
+nafees_iqbal_man,نفیس اقبال,Nafees Iqbal,,,muhammad_iqbal_man,26,,False
+mudassir_iqbal_man,مدثر اقبال,Mudassir Iqbal,,,muhammad_iqbal_man,26,,False
+shahid_iqbal_man,شاہد اقبال,Shahid Iqbal,,,muhammad_iqbal_man,26,,False
+abdul_razzaq_man,عبدالرزاق,Abdul Razzaq,,,abdul_rehman_man,25,,False
+nadeem_man,ندیم,Nadeem,,,abdul_razzaq_man,26,,False
+waseem_man,وسیم,Waseem,,,abdul_razzaq_man,26,,False
+tauseef_man,توصیف,Tauseef,,,abdul_razzaq_man,26,,False
+muhammad_alam_man,محمد عالم,Muhammad Alam,,,muhammad_ali_nadir,24,,True
 jamaluddin,جمال الدین,Jamaluddin,5049,سلطان جلال,muhammad_ali_hatim,22,,False
 gul_jd,گل,Gul,,,jamaluddin,23,,False
 mir_wali,میر ولی,Mir Wali,,,gul_jd,24,,True
 ghulam_ali,غلام علی,Ghulam Ali,,,gul_jd,24,,True
 abdul_rehman_jd,عبدالرحمن,Abdur Rehman,,,jamaluddin,23,,False
-mir_sultan_mk,میر سلطان بن محمد خان,Mir Sultan bin Muhammad Khan,5046,ملتان جلال,abdul_rehman_jd,24,,False
-shaukat_zaman,شوکت زمان,Shaukat Zaman,,,mir_sultan_mk,25,,False
-mujtaba_ms,مجتبیٰ,Mujtaba,,,shaukat_zaman,26,,False
-habib_rehman_ms,حبیب الرحمن,Habib-ur-Rehman,,,mir_sultan_mk,25,,False
-zia_muhammad,ضیاء محمد,Zia Muhammad,,,habib_rehman_ms,26,,False
-muhammad_amir_ms,محمد امیر,Muhammad Amir,,,habib_rehman_ms,26,,False
-khalil_rehman,خلیل الرحمن,Khalil-ur-Rehman,,,mir_sultan_mk,25,,False
-sabir_zaman,صابر زمان,Sabir Zaman,,,mir_sultan_mk,25,,False
-muhammad_shoaib,محمد شعیب,Muhammad Shoaib,,,sabir_zaman,26,,False
-muhammad_idrees,محمد ادریس,Muhammad Idrees,,,muhammad_shoaib,27,,False
-muhammad_azam,محمد اعظم,Muhammad Azam,,,sabir_zaman,26,,False
-muhammad_siddique_ms,محمد صدیق,Muhammad Siddique,,,muhammad_azam,27,,False
-muhammad_usman_ms,محمد عثمان,Muhammad Usman,,,sabir_zaman,26,,False
+mir_sultan_mk,میر سلطان,Mir Sultan,,,abdul_rehman_jd,24,,False
+javed_ms,جاوید,Javed,,,mir_sultan_mk,25,,False
+shahid_jv,شاہد,Shahid,,,javed_ms,26,,False
+qasim_jv,قاسم,Qasim,,,javed_ms,26,,False
+asim_jv,عاصم,Asim,,,javed_ms,26,,False
 mayoli,مای ولی,Mai Wali,,,jamaluddin,23,,False
 khadim_ahmad,خادم احمد,Khadim Ahmad,,,mayoli,24,,False
 ramzan_jd,رمضان,Ramzan,,,khadim_ahmad,25,,False
@@ -214,8 +227,7 @@ sher_muhammad_ag,شیر محمد,Sher Muhammad,,,bahadur,24,,False
 rashid_muhammad_ag,رشید محمد,Rashid Muhammad,,,sher_muhammad_ag,25,,False
 mohsin_ag,محسن,Mohsin,,,rashid_muhammad_ag,26,,False
 ahsan_ag,احسن,Ahsan,,,rashid_muhammad_ag,26,,False
-sardar_muhammad,سردار محمد,Sardar Muhammad,,,bahadur,24,,False
-madad_b,مدد,Madad,,,bahadur,24,,False
+sardar_muhammad,سردار محمد,Sardar Muhammad,,,bahadur,24,,True
 fateh_muhammad,فتح محمد,Fateh Muhammad,,,ahmad_gul,23,,False
 mureed_muhammad,مرید محمد,Mureed Muhammad,,,fateh_muhammad,24,,False
 akbar,اکبر,Akbar,,,mureed_muhammad,25,,False
@@ -223,9 +235,17 @@ hamid,حمید,Hamid,,,mureed_muhammad,25,,False
 fayaz,فیاض,Fayaz,,,mureed_muhammad,25,,False
 tauqeer_ag,توقیر,Tauqeer,,,mureed_muhammad,25,,False
 naveed_khalid,نوید (عرف خالد),Naveed alias Khalid,,,mureed_muhammad,25,,False
-jahangir,جہانگیر,Jahangir,,,fateh_muhammad,24,,False
-madad_f,مدد,Madad,,,fateh_muhammad,24,,False
+jahangir,جہانگیر,Jahangir,,,fateh_muhammad,24,,True
 wali_muhammad,ولی محمد,Wali Muhammad,,,ahmad_gul,23,,False
+wali_ahmed_wm,ولی احمد,Wali Ahmed,,,wali_muhammad,24,,True
+muhammad_siddique_wm,محمد صدیق,Muhammad Siddique,,,wali_muhammad,24,,False
+imtiaz_wm,امتیاز,Imtiaz,,,muhammad_siddique_wm,25,,False
+abdul_mateen_wm,عبدالمتین,Abdul Mateen,,,imtiaz_wm,26,,False
+ijaz_wm,اعجاز,Ijaz,,,muhammad_siddique_wm,25,,False
+tauseef_wm,توصیف,Tauseef,,,muhammad_siddique_wm,25,,False
+atar_zaman_wm,عطر زمان,Atar Zaman,,,wali_muhammad,24,,False
+fida_muhammad_wm,فدا محمد,Fida Muhammad,,,atar_zaman_wm,25,,False
+usama_wm,اسامہ,Usama,,,fida_muhammad_wm,26,,False
 gul_muhammad_ag,گل محمد,Gul Muhammad,,,ahmad_gul,23,,False
 muhammad_imtiaz,محمد امتیاز,Muhammad Imtiaz,,,gul_muhammad_ag,24,,False
 tahir_imtiaz,طاہر امتیاز,Tahir Imtiaz,,,muhammad_imtiaz,25,,False
@@ -242,13 +262,21 @@ muhammad_naseer_dr,محمد نصیر,Muhammad Naseer,,,pir_muhammad,27,,False
 abdullah_pn,عبداللہ,Abdullah,,,muhammad_naseer_dr,28,,False
 abu_bakr,ابوبکر,Abu Bakr,,,muhammad_naseer_dr,28,,False
 bashir_ahmed_k,بشیر احمد,Bashir Ahmed,5049,,faiz_alam_k,26,,False
+muhammad_ibrahim_ba,محمد ابراہیم,Muhammad Ibrahim,,,bashir_ahmed_k,27,,False
+muhammad_zubair_ba,محمد زبیر,Muhammad Zubair,,,muhammad_ibrahim_ba,28,,False
+muhammad_masood_ba,محمد مسعود,Muhammad Masood,,,muhammad_ibrahim_ba,28,,False
+habib_ahmed_ba,حبیب احمد,Habib Ahmed,,,muhammad_ibrahim_ba,28,,False
+muhammad_rafiq_ba,محمد رفیق,Muhammad Rafiq,,,bashir_ahmed_k,27,,False
+mahmood_ahmed_ba,محمود احمد,Mahmood Ahmed,,,muhammad_rafiq_ba,28,,False
+hasnain_ahmed_ba,حسنین احمد,Hasnain Ahmed,,,muhammad_rafiq_ba,28,,False
+muhammad_saghir_ba,محمد صغیر,Muhammad Saghir,,,bashir_ahmed_k,27,,False
 wazir_muhammad,وزیر محمد,Wazir Muhammad,,,faiz_alam_k,26,,False
 muhammad_hanif,محمد حنیف,Muhammad Hanif,,,wazir_muhammad,27,,False
 muhammad_khayyam,محمد خیام,Muhammad Khayyam,,,muhammad_hanif,28,,False
 muhammad_ammar,محمد عمار,Muhammad Ammar,,,muhammad_hanif,28,,False
 muhammad_hassan,محمد حسان,Muhammad Hassan,,,muhammad_hanif,28,,False
 tanveer_ahmed_k,تنویر احمد,Tanveer Ahmed,,,wazir_muhammad,27,,False
-farrukh,فرخ,Farrukh,,,wazir_muhammad,27,,False
+farrukh,محمد فرخ وزیر,Muhammad Farrukh Wazir,,,wazir_muhammad,27,,False
 kamal_khan_k,کالا خان,Kamal Khan,,,noor_alam,25,,False
 abdul_karim,عبدالکریم بن کالا خان,Abdul Karim,5051,,kamal_khan_k,26,,False
 sajid_mehmood,ساجد محمود,Sajid Mahmood,,,abdul_karim,27,,False
@@ -264,10 +292,10 @@ syed_alam_k,سید عالم بن نور عالم,Syed Alam,5052,,noor_alam,25,,F
 muhammad_riaz_sy,محمد ریاض,Muhammad Riaz,,,syed_alam_k,26,,False
 muhammad_siddique_sy,محمد صدیق,Muhammad Siddique,,,syed_alam_k,26,,False
 muhammad_rashid_sy,محمد رشید,Muhammad Rashid,,,syed_alam_k,26,,False
-muhammad_rafiq_sy,محمد رفیق,Muhammad Rafiq,,,muhammad_rashid_sy,27,,False
 aziz_rehman_sy,عزیز الرحمن,Aziz-ur-Rehman,,,syed_alam_k,26,,False
 muhammad_farid_sy,محمد فرید,Muhammad Farid,,,syed_alam_k,26,,False
-muhammad_shafiq_sy,محمد شفیق,Muhammad Shafiq,,,muhammad_farid_sy,27,,False
+muhammad_shafiq_sy,محمد شفیق,Muhammad Shafiq,,,muhammad_farid_sy,27,,True
+muhammad_rafiq_sy,محمد رفیق,Muhammad Rafiq,,,syed_alam_k,26,,False
 dost_muhammad,دوست محمد بن نور عالم,Dost Muhammad,5053,ملتان جلال,noor_alam,25,,False
 khawaja_muhammad,خواجہ محمد,Khawaja Muhammad,,,dost_muhammad,26,,False
 mushtaq_ahmed,مشتاق احمد,Mushtaq Ahmed,,,khawaja_muhammad,27,,False
@@ -283,34 +311,34 @@ muhammad_zahoor,محمد ظہور,Muhammad Zahoor,,,lal_muhammad,27,,False
 muhammad_ghafoor,محمد غفور,Muhammad Ghafoor,,,lal_muhammad,27,,False
 rashid_muhammad_dm,رشید محمد,Rashid Muhammad,,,dost_muhammad,26,,False
 zahir_ahmed_dm,ظہیر احمد,Zahir Ahmed,,,rashid_muhammad_dm,27,,False
-taj_muhammad,تاج محمد,Taj Muhammad,,,dost_muhammad,26,مرحوم,False
+taj_muhammad,تاج محمد,Taj Muhammad,,,dost_muhammad,26,مرحوم,True
 hayat_muhammad,حیات محمد,Hayat Muhammad,5055,,kalu,24,,False
 muhammad_mansab,محمد منصف,Muhammad Mansab,,,hayat_muhammad,25,,False
 sarfaraz_hm,سرفراز,Sarfraz,,,muhammad_mansab,26,,False
-muhammad_sadiq_lulah,محمد صادق,Muhammad Sadiq Lulah,,,hayat_muhammad,25,,False
+muhammad_sadiq_lulah,محمد صادق,Muhammad Sadiq Lulah,,,hayat_muhammad,25,,True
 mir_zaman_kalu,میر زمان بن کالو,Mir Zaman bin Kalu,5056,ملتان جمیل,kalu,24,,False
 haider_zaman,حیدر زمان,Haider Zaman,,,mir_zaman_kalu,25,,False
 ali_zaman,علی زمان,Ali Zaman,,,haider_zaman,26,,False
 habib_rehman_az,حبیب الرحمن,Habib-ur-Rehman,,,ali_zaman,27,,False
 muhammad_amin,محمد امین,Muhammad Amin,,,habib_rehman_az,28,,False
+muhammad_jamil_az,محمد جمیل,Muhammad Jamil,,,ali_zaman,27,,False
+wajid,واجد,Wajid,,,muhammad_jamil_az,28,,False
 shakeel_ahmed_az,شکیل احمد,Shakeel Ahmed,,,ali_zaman,27,,False
-muhammad_jamil_az,محمد جمیل,Muhammad Jamil,,,shakeel_ahmed_az,28,,False
-wajid,واجد,Wajid,,,muhammad_jamil_az,29,,False
+muhammad_aqeel,محمد عقیل,Muhammad Aqeel,,,shakeel_ahmed_az,28,,False
+muhammad_zeeshan,محمد ذیشان,Muhammad Zeeshan,,,shakeel_ahmed_az,28,,False
+naveed_akhtar,نوید اختر,Naveed Akhtar,,,ali_zaman,27,,False
 wahid_hussain,واحد حسین,Wahid Hussain,,,ali_zaman,27,,False
-naveed_akhtar,نوید اختر,Naveed Akhtar,,,wahid_hussain,28,,False
-muhammad_aqeel,محمد عقیل,Muhammad Aqeel,,,naveed_akhtar,29,,False
-muhammad_zeeshan,محمد ذیشان,Muhammad Zeeshan,,,naveed_akhtar,29,,False
 safdar_zaman,صفدر زمان,Safdar Zaman,,,haider_zaman,26,,False
 muhammad_imran,محمد عمران,Muhammad Imran,,,safdar_zaman,27,,False
 muhammad_mudassir,محمد مدثر,Muhammad Mudassir,,,muhammad_imran,28,,False
+abdul_wahab,عبدالوہاب,Abdul Wahab,,,muhammad_imran,28,,False
+ali_imran,علی عمران,Ali Imran,,,muhammad_imran,28,,False
+abdul_rafi,عبدالرافع,Abdul Rafi,,,muhammad_imran,28,,False
 ali_farman_az,علی فرمان,Ali Farman,,,safdar_zaman,27,,False
 sajid_mehmood_az,ساجد محمود,Sajid Mahmood,,,safdar_zaman,27,,False
-majid,ماجد,Majid,,,sajid_mehmood_az,28,,False
-abdul_wahab,عبدالوہاب,Abdul Wahab,,,majid,29,,False
-ali_imran,علی عمران,Ali Imran,,,majid,29,,False
-abdul_rafi,عبدالرافع,Abdul Rafi,,,majid,29,,False
+majid,ماجد,Majid,,,safdar_zaman,27,,False
 rashid_az,راشد,Rashid,,,safdar_zaman,27,,False
-muhammad_taj,محمد تاج الدولہ,Muhammad Taj ud-Daula,,,haider_zaman,26,,False
+muhammad_taj,محمد تاج,Muhammad Taj,,,haider_zaman,26,,True
 fida_muhammad,فدا محمد,Fida Muhammad,,,haider_zaman,26,,False
 nabeel_ahmed,نبیل احمد,Nabeel Ahmed,,,fida_muhammad,27,,False
 haroon,ہارون,Haroon,,,fida_muhammad,27,,False
@@ -346,7 +374,7 @@ child___fazal_re_1,منیب,Muneeb,,,__fazal_re_1,27,,False
 child___fazal__1,عبداللہ,Abdullah,,,__fazal_re_1,27,,False
 gohar_rehman_gz,گوہر رحمن,Gohar Rehman,,,gul_zaman_kalu,25,,True
 khilqat_rehman,محمدیوسف,Khilqat-ur-Rehman,,,gul_zaman_kalu,25,,False
-__khilqat_rehm,محمد جاوید,Muhammad Javed,,,khilqat_rehman,26,,False
+__khilqat_rehm,محمد جاوید,Muhammad Javed,,,khilqat_rehman,26,,True
 __khilqat__1,چن زیب,Shan Zeb,,,khilqat_rehman,26,,False
 child___khilqat__1,نازک,Nazuk,,,__khilqat__1,27,,False
 child___khilqa_1,حماد,Hammad,,,__khilqat__1,27,,False
@@ -370,8 +398,9 @@ child_child_mehr_y,عدنان,Adnan,,,child_mehr_yusuf_g,27,,False
 child_child_me_1,نعمان,Noman,,,child_mehr_yusuf_g,27,,False
 __child_mehr_y,سیف اللہ,Saifullah,,,child_mehr_yusuf_g,27,,False
 __mehr_yusuf_g,حفیظ الرحمن,Hafeez ur Rehman,,,mehr_yusuf_gz,26,,False
+muhammad_kalu,محمد,Muhammad,,,kalu,24,,True
 __bakhtawar,معلوم نہیں,Unknown,,,bakhtawar,23,,False
-child_bakhtawar,مٹھا,Mitha,,,bakhtawar,23,,False
+child_bakhtawar,مٹھا,Mitha,,,bakhtawar,23,,True
 barkhurdar,برخوردار (عرف پرخورہ),Barkhurdar,5059,,kala,17,,False
 bund_khan,بند خان,Bund Khan,,,barkhurdar,18,,False
 ali_muhammad,علی محمد,Ali Muhammad,,,bund_khan,19,,False
@@ -379,40 +408,41 @@ muhammad_gul,محمد گل,Muhammad Gul,,,ali_muhammad,20,,False
 mutawalli,متولی,Mutawalli,,,muhammad_gul,21,,False
 sher_zaman_mg,شیر زمان,Sher Zaman,,,mutawalli,22,,False
 muhammad_hussain,محمد حسین,Muhammad Hussain,,,sher_zaman_mg,23,,False
-faiz_alam_mg,فیض عالم,Faiz Alam,5060,,muhammad_gul,21,,False
-muhammad_khan_mg,محمد خان,Muhammad Khan,5060,,faiz_alam_mg,22,,False
-miskin,مسکین,Miskin,,,muhammad_khan_mg,23,,False
-abdul_karim_mg,عبدالکریم,Abdul Karim,,,miskin,24,,False
-muhammad_waseem,محمد وسیم,Muhammad Waseem,,,miskin,24,,False
-muhammad_nadeem_mg,محمد ندیم,Muhammad Nadeem,,,miskin,24,,False
-muhammad_siddiq_mg,محمد صدیق,Muhammad Siddiq,,,muhammad_khan_mg,23,,False
-muhammad_rafiq_mg,محمد رفیق,Muhammad Rafiq,,,muhammad_siddiq_mg,24,,False
-maqsood_mg,مقصود,Maqsood,,,muhammad_siddiq_mg,24,,False
-muhammad_shakeel_mg,محمد شکیل,Muhammad Shakeel,,,muhammad_siddiq_mg,24,,False
-faiz_alam_bmg,فیض عالم بن محمد گل,Faiz Alam bin Muhammad Gul,,,faiz_alam_mg,22,,False
-muhammad_bashir_mg,محمد بشیر,Muhammad Bashir,,,faiz_alam_bmg,23,لاڈولہ,False
-muhammad_yaqub_mg,محمد یعقوب,Muhammad Yaqub,,,muhammad_bashir_mg,24,,False
-muhammad_ibrahim_mg,محمد ابراہیم,Muhammad Ibrahim,,,muhammad_yaqub_mg,25,,False
-daniyal_mg,دانیال,Daniyal,,,muhammad_ibrahim_mg,26,,False
-muhammad_ismail_mg,محمد اسماعیل,Muhammad Ismail,,,muhammad_bashir_mg,24,,False
-muhammad_jamil_mg,محمد جمیل,Muhammad Jamil,,,muhammad_ismail_mg,25,,False
-latif,لطیف,Latif,,,muhammad_jamil_mg,26,,False
-shamail,شمائل,Shamail,,,muhammad_jamil_mg,26,,False
-arif_mg,عارف,Arif,,,muhammad_jamil_mg,26,,False
-muhammad_ishaq_mg,محمد اسحاق,Muhammad Ishaq,,,muhammad_bashir_mg,24,,False
-muhammad_riaz_mg,محمد ریاض,Muhammad Riaz,,,muhammad_ishaq_mg,25,,False
-umair,عمیر,Umair,,,muhammad_riaz_mg,26,,False
-muhammad_fayyaz,محمد فیاض,Muhammad Fayyaz,,,muhammad_ishaq_mg,25,,False
-kashif_raza,کاشف رضا,Kashif Raza,,,muhammad_fayyaz,26,,False
-muhammad_ilyas_mg,محمد الیاس,Muhammad Ilyas,,,muhammad_ishaq_mg,25,,False
-hassan_raza,حسن رضا,Hassan Raza,,,muhammad_ilyas_mg,26,,False
-ahsan_raza,احسن رضا,Ahsan Raza,,,muhammad_ilyas_mg,26,,False
-naseer_alam,نصیر عالم,Naseer Alam,,,muhammad_ishaq_mg,25,,False
+faiz_alam_bmg,فیض عالم,Faiz Alam,5060,,muhammad_gul,21,,False
+muhammad_bashir_mg,محمد بشیر,Muhammad Bashir,,,faiz_alam_bmg,22,,True
+muhammad_yaqub_mg,محمد یعقوب,Muhammad Yaqub,,,faiz_alam_bmg,22,,False
+muhammad_ibrahim_mg,محمد ابراہیم,Muhammad Ibrahim,,,muhammad_yaqub_mg,23,,False
+daniyal_mg,دانیال,Daniyal,,,muhammad_ibrahim_mg,24,,False
+muhammad_ismail_mg,محمد اسماعیل,Muhammad Ismail,,,faiz_alam_bmg,22,,False
+muhammad_jamil_mg,محمد جمیل,Muhammad Jamil,,,muhammad_ismail_mg,23,,False
+latif,لطیف,Latif,,,muhammad_jamil_mg,24,,False
+shamail,شمائل,Shamail,,,muhammad_jamil_mg,24,,False
+arif_mg,عارف,Arif,,,muhammad_jamil_mg,24,,False
+muhammad_ishaq_mg,محمد اسحاق,Muhammad Ishaq,,,faiz_alam_bmg,22,,False
+muhammad_riaz_mg,محمد ریاض,Muhammad Riaz,,,muhammad_ishaq_mg,23,,False
+umair,عمیر,Umair,,,muhammad_riaz_mg,24,,False
+muhammad_fayyaz,محمد فیاض,Muhammad Fayyaz,,,muhammad_ishaq_mg,23,,False
+kashif_raza,کاشف رضا,Kashif Raza,,,muhammad_fayyaz,24,,False
+muhammad_ilyas_mg,محمد الیاس,Muhammad Ilyas,,,muhammad_ishaq_mg,23,,False
+hassan_raza,حسن رضا,Hassan Raza,,,muhammad_ilyas_mg,24,,False
+ahsan_raza,احسن رضا,Ahsan Raza,,,muhammad_ilyas_mg,24,,False
+naseer_alam,نصیر عالم,Naseer Alam,,,muhammad_ishaq_mg,23,,False
+muhammad_khan_mg,محمد خان,Muhammad Khan,5060,,muhammad_gul,21,,False
+miskin,مسکین,Miskin,,,muhammad_khan_mg,22,,False
+abdul_karim_mg,عبدالکریم,Abdul Karim,,,miskin,23,,False
+muhammad_waseem,محمد وسیم,Muhammad Waseem,,,miskin,23,,False
+muhammad_nadeem_mg,محمد ندیم,Muhammad Nadeem,,,miskin,23,,False
+muhammad_siddiq_mg,محمد صدیق,Muhammad Siddiq,,,muhammad_khan_mg,22,,False
+muhammad_rafiq_mg,محمد رفیق,Muhammad Rafiq,,,muhammad_siddiq_mg,23,,False
+maqsood_mg,مقصود,Maqsood,,,muhammad_siddiq_mg,23,,False
+muhammad_shakeel_mg,محمد شکیل,Muhammad Shakeel,,,muhammad_siddiq_mg,23,,False
+muhammad_nabeel_mg,محمد نبیل,Muhammad Nabeel,,,muhammad_siddiq_mg,23,,False
 abdullah_mg,عبداللہ,Abdullah,,,muhammad_gul,21,,False
 karam_elahi,کرم الہی,Karam Elahi,,,abdullah_mg,22,,False
 nazir_ke,نذیر,Nazir,,,karam_elahi,23,,False
 aurangzeb_ke,اورنگ زیب,Aurangzeb,,,karam_elahi,23,,False
-manzoor_bashir,منظور بشیر,Manzoor Bashir,,,karam_elahi,23,,False
+manzoor_bashir,منظور,Manzoor,,,karam_elahi,23,,False
+shabbir_ke,شبیر,Shabbir,,,karam_elahi,23,,False
 abdul_jabbar_mg,عبد الجبار,Abdul Jabbar,,,abdullah_mg,22,گورکی سے اولی,False
 hanif,حنیف,Hanif,,,abdul_jabbar_mg,23,,False
 saeed_aj,سعید,Saeed,,,abdul_jabbar_mg,23,,False
@@ -422,5 +452,5 @@ zumurd,زمرد,Zumurd,,,abdul_jabbar_mg,23,,False
 zafar_iqbal,ظفر اقبال,Zafar Iqbal,,,abdul_jabbar_mg,23,,False
 firoz_din,فیروز دین,Firoz Din,,,muhammad_gul,21,,False
 muhammad_yusuf_fd,محمد یوسف,Muhammad Yusuf,,,firoz_din,22,,False
-mabban,مبن,Mabban,,,badal_jaral,6,,False
+mabban,حیال,Hayal,,,badal_jaral,6,,False
 malik_muhammad_mehr,ملک محمد مہر,Malik Muhammad Mehr,,,karam_ali,3,,False

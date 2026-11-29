@@ -320,11 +320,14 @@
     return { nodes, links, width, height, focusY };
   }
 
+  const NO_CHILDREN_LABEL = "لا اولاد";
+
   function personName(data, truncate) {
     const name = data.name_urdu || data.name_en || data.id || "";
-    if (!truncate) return name;
+    const suffix = data.la_walad ? ` (${NO_CHILDREN_LABEL})` : "";
+    if (!truncate) return name + suffix;
     const max = MOBILE ? 22 : 28;
-    return name.length > max ? name.slice(0, max) + "…" : name;
+    return (name.length > max ? name.slice(0, max) + "…" : name) + suffix;
   }
 
   function labelText(data) {
@@ -590,8 +593,9 @@
       <h2>${esc(data.name_urdu || data.id)}</h2>
       <p class="en-name">${esc(data.name_en || "")}</p>
       ${
-        parent || data.note
+        parent || data.note || data.la_walad
           ? `<dl>
+        ${data.la_walad ? `<dt>اولاد</dt><dd>${NO_CHILDREN_LABEL}</dd>` : ""}
         ${parent ? `<dt><span class="meta-icon" aria-hidden="true">👤</span> والد</dt><dd>${esc(parent.name_urdu || parent.name_en || parent.id)}</dd>` : ""}
         ${data.note ? `<dt><span class="meta-icon" aria-hidden="true">📝</span> نوٹ</dt><dd>${esc(data.note)}</dd>` : ""}
       </dl>`

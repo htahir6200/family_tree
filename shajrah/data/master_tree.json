@@ -3,9 +3,9 @@
   "title_en": "Qutub Haider Shah Lineage",
   "source_images": 26,
   "stats": {
-    "total_entries": 425,
-    "unique_persons": 424,
-    "max_depth": 29
+    "total_entries": 455,
+    "unique_persons": 455,
+    "max_depth": 28
   },
   "tree": {
     "id": "qutub_haider",
@@ -183,14 +183,7 @@
                                                                                                           {
                                                                                                             "id": "samiullah",
                                                                                                             "name_urdu": "سمیع اللہ",
-                                                                                                            "name_en": "Samiullah",
-                                                                                                            "children": [
-                                                                                                              {
-                                                                                                                "id": "rehan",
-                                                                                                                "name_urdu": "ریحان",
-                                                                                                                "name_en": "Rehan"
-                                                                                                              }
-                                                                                                            ]
+                                                                                                            "name_en": "Samiullah"
                                                                                                           }
                                                                                                         ]
                                                                                                       },
@@ -366,11 +359,6 @@
                                                                                                         "id": "yasir_gz",
                                                                                                         "name_urdu": "یاسر",
                                                                                                         "name_en": "Yasir"
-                                                                                                      },
-                                                                                                      {
-                                                                                                        "id": "child_gulzar",
-                                                                                                        "name_urdu": "محسن",
-                                                                                                        "name_en": "Mohsin"
                                                                                                       }
                                                                                                     ]
                                                                                                   },
@@ -461,7 +449,8 @@
                                                                                                       {
                                                                                                         "id": "raza_muhammad_fm",
                                                                                                         "name_urdu": "رضا محمد",
-                                                                                                        "name_en": "Raza Muhammad"
+                                                                                                        "name_en": "Raza Muhammad",
+                                                                                                        "la_walad": true
                                                                                                       },
                                                                                                       {
                                                                                                         "id": "bashir_muhammad_fm",
@@ -496,48 +485,27 @@
                                                                                                     "id": "syed_alam_sa",
                                                                                                     "name_en": "Syed Alam",
                                                                                                     "ref": "5042",
+                                                                                                    "name_urdu": "فیض عالم",
                                                                                                     "children": [
                                                                                                       {
-                                                                                                        "id": "muhammad_riaz_sa",
-                                                                                                        "name_urdu": "محمد ریاض",
-                                                                                                        "name_en": "Muhammad Riaz"
+                                                                                                        "id": "muhammad_ashraf_fm",
+                                                                                                        "name_urdu": "محمد اشرف",
+                                                                                                        "name_en": "Muhammad Ashraf",
+                                                                                                        "la_walad": true
                                                                                                       },
                                                                                                       {
-                                                                                                        "id": "muhammad_siddique_sa",
-                                                                                                        "name_urdu": "محمد صدیق",
-                                                                                                        "name_en": "Muhammad Siddique"
+                                                                                                        "id": "muhammad_akram_fm",
+                                                                                                        "name_urdu": "محمد اکرم",
+                                                                                                        "name_en": "Muhammad Akram",
+                                                                                                        "la_walad": true
                                                                                                       },
                                                                                                       {
-                                                                                                        "id": "muhammad_rashid_sa",
-                                                                                                        "name_urdu": "محمد راشد",
-                                                                                                        "name_en": "Muhammad Rashid",
-                                                                                                        "children": [
-                                                                                                          {
-                                                                                                            "id": "muhammad_rafiq_sa",
-                                                                                                            "name_urdu": "محمد رفیق",
-                                                                                                            "name_en": "Muhammad Rafiq"
-                                                                                                          }
-                                                                                                        ]
-                                                                                                      },
-                                                                                                      {
-                                                                                                        "id": "aziz_rehman_sa",
-                                                                                                        "name_urdu": "عزیز الرحمن",
-                                                                                                        "name_en": "Aziz-ur-Rehman"
-                                                                                                      },
-                                                                                                      {
-                                                                                                        "id": "muhammad_farid_sa",
-                                                                                                        "name_urdu": "محمد فرید",
-                                                                                                        "name_en": "Muhammad Farid",
-                                                                                                        "children": [
-                                                                                                          {
-                                                                                                            "id": "muhammad_shafiq_sa",
-                                                                                                            "name_urdu": "محمد شفیق",
-                                                                                                            "name_en": "Muhammad Shafiq"
-                                                                                                          }
-                                                                                                        ]
+                                                                                                        "id": "muhammad_saleem_fm",
+                                                                                                        "name_urdu": "محمد سلیم",
+                                                                                                        "name_en": "Muhammad Saleem",
+                                                                                                        "la_walad": true
                                                                                                       }
-                                                                                                    ],
-                                                                                                    "name_urdu": "فیض عالم"
+                                                                                                    ]
                                                                                                   },
                                                                                                   {
                                                                                                     "id": "faiz_alam_5047",
@@ -699,8 +667,13 @@
                                                                                                       },
                                                                                                       {
                                                                                                         "id": "bilal_usman",
-                                                                                                        "name_urdu": "محمد بلال عثمان",
-                                                                                                        "name_en": "Muhammad Bilal Usman"
+                                                                                                        "name_urdu": "محمد بلال",
+                                                                                                        "name_en": "Muhammad Bilal"
+                                                                                                      },
+                                                                                                      {
+                                                                                                        "id": "usman_fm",
+                                                                                                        "name_urdu": "عثمان",
+                                                                                                        "name_en": "Usman"
                                                                                                       }
                                                                                                     ]
                                                                                                   }
@@ -727,48 +700,151 @@
                                                                                                         "ref": "5046",
                                                                                                         "children": [
                                                                                                           {
-                                                                                                            "id": "abdul_jabbar_ms",
-                                                                                                            "name_urdu": "عبدالجبار",
-                                                                                                            "name_en": "Abdul Jabbar",
+                                                                                                            "id": "shaukat_zaman",
+                                                                                                            "name_urdu": "شوکت زمان",
+                                                                                                            "name_en": "Shaukat Zaman",
                                                                                                             "children": [
                                                                                                               {
-                                                                                                                "id": "banaras",
-                                                                                                                "name_urdu": "بنارس",
-                                                                                                                "name_en": "Banaras",
-                                                                                                                "children": [
-                                                                                                                  {
-                                                                                                                    "id": "muhammad_abid",
-                                                                                                                    "name_urdu": "محمد عابد",
-                                                                                                                    "name_en": "Muhammad Abid"
-                                                                                                                  }
-                                                                                                                ]
+                                                                                                                "id": "mujtaba_ms",
+                                                                                                                "name_urdu": "مجتبیٰ",
+                                                                                                                "name_en": "Mujtaba"
                                                                                                               }
                                                                                                             ]
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "id": "habib_rehman_ms",
+                                                                                                            "name_urdu": "حبیب الرحمن",
+                                                                                                            "name_en": "Habib-ur-Rehman",
+                                                                                                            "children": [
+                                                                                                              {
+                                                                                                                "id": "zia_muhammad",
+                                                                                                                "name_urdu": "ضیاء محمد",
+                                                                                                                "name_en": "Zia Muhammad"
+                                                                                                              },
+                                                                                                              {
+                                                                                                                "id": "muhammad_amir_ms",
+                                                                                                                "name_urdu": "محمد امیر",
+                                                                                                                "name_en": "Muhammad Amir"
+                                                                                                              }
+                                                                                                            ]
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "id": "khalil_rehman",
+                                                                                                            "name_urdu": "خلیل الرحمن",
+                                                                                                            "name_en": "Khalil-ur-Rehman",
+                                                                                                            "children": [
+                                                                                                              {
+                                                                                                                "id": "muhammad_shoaib",
+                                                                                                                "name_urdu": "محمد شعیب",
+                                                                                                                "name_en": "Muhammad Shoaib"
+                                                                                                              },
+                                                                                                              {
+                                                                                                                "id": "muhammad_azam",
+                                                                                                                "name_urdu": "محمد اعظم",
+                                                                                                                "name_en": "Muhammad Azam"
+                                                                                                              },
+                                                                                                              {
+                                                                                                                "id": "muhammad_usman_ms",
+                                                                                                                "name_urdu": "محمد عثمان",
+                                                                                                                "name_en": "Muhammad Usman"
+                                                                                                              }
+                                                                                                            ]
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "id": "sabir_zaman",
+                                                                                                            "name_urdu": "صابر زمان",
+                                                                                                            "name_en": "Sabir Zaman",
+                                                                                                            "children": [
+                                                                                                              {
+                                                                                                                "id": "muhammad_idrees",
+                                                                                                                "name_urdu": "محمد ادریس",
+                                                                                                                "name_en": "Muhammad Idrees"
+                                                                                                              },
+                                                                                                              {
+                                                                                                                "id": "muhammad_siddique_ms",
+                                                                                                                "name_urdu": "محمد صدیق",
+                                                                                                                "name_en": "Muhammad Siddique"
+                                                                                                              }
+                                                                                                            ]
+                                                                                                          }
+                                                                                                        ],
+                                                                                                        "clan": "ملتان جلال"
+                                                                                                      },
+                                                                                                      {
+                                                                                                        "id": "abdul_jabbar_ms",
+                                                                                                        "name_urdu": "عبدالجبار",
+                                                                                                        "name_en": "Abdul Jabbar",
+                                                                                                        "children": [
+                                                                                                          {
+                                                                                                            "id": "banaras",
+                                                                                                            "name_urdu": "بنارس",
+                                                                                                            "name_en": "Banaras",
+                                                                                                            "children": [
+                                                                                                              {
+                                                                                                                "id": "muhammad_abid",
+                                                                                                                "name_urdu": "محمد عابد",
+                                                                                                                "name_en": "Muhammad Abid"
+                                                                                                              },
+                                                                                                              {
+                                                                                                                "id": "sajid_muhammad_w",
+                                                                                                                "name_urdu": "ساجد محمد",
+                                                                                                                "name_en": "Sajid Muhammad"
+                                                                                                              }
+                                                                                                            ]
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "id": "khaliq_ad",
+                                                                                                            "name_urdu": "خالق",
+                                                                                                            "name_en": "Khaliq"
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "id": "waris",
+                                                                                                            "name_urdu": "وارث",
+                                                                                                            "name_en": "Waris"
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "id": "abdul_malik",
+                                                                                                            "name_urdu": "عبدالمالک",
+                                                                                                            "name_en": "Abdul Malik"
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "id": "muhammad_arif",
+                                                                                                            "name_urdu": "محمد عارف",
+                                                                                                            "name_en": "Muhammad Arif"
                                                                                                           }
                                                                                                         ]
                                                                                                       },
                                                                                                       {
-                                                                                                        "id": "kand_khan",
-                                                                                                        "name_urdu": "کاند خان",
-                                                                                                        "name_en": "Kand Khan",
-                                                                                                        "ref": "5046",
+                                                                                                        "id": "kamal_khan_ad",
+                                                                                                        "name_urdu": "کالا خان",
+                                                                                                        "name_en": "Kamal Khan",
                                                                                                         "children": [
                                                                                                           {
-                                                                                                            "id": "kamal_khan_ad",
-                                                                                                            "name_urdu": "کالا خان",
-                                                                                                            "name_en": "Kamal Khan",
-                                                                                                            "children": [
-                                                                                                              {
-                                                                                                                "id": "muhammad_arshad",
-                                                                                                                "name_urdu": "محمد ارشد",
-                                                                                                                "name_en": "Muhammad Arshad"
-                                                                                                              },
-                                                                                                              {
-                                                                                                                "id": "muhammad_asghar",
-                                                                                                                "name_urdu": "محمد اصغر",
-                                                                                                                "name_en": "Muhammad Asghar"
-                                                                                                              }
-                                                                                                            ]
+                                                                                                            "id": "muhammad_arshad",
+                                                                                                            "name_urdu": "محمد ارشد",
+                                                                                                            "name_en": "Muhammad Arshad"
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "id": "muhammad_asghar",
+                                                                                                            "name_urdu": "محمد اصغر",
+                                                                                                            "name_en": "Muhammad Asghar"
+                                                                                                          }
+                                                                                                        ]
+                                                                                                      },
+                                                                                                      {
+                                                                                                        "id": "abdul_rehman_kz2",
+                                                                                                        "name_urdu": "عبدالرحمن بن محمد خان",
+                                                                                                        "name_en": "Abdul Rehman",
+                                                                                                        "children": [
+                                                                                                          {
+                                                                                                            "id": "muhammad_rizwan_ar",
+                                                                                                            "name_urdu": "محمد رضوان",
+                                                                                                            "name_en": "Muhammad Rizwan"
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "id": "farman_ali",
+                                                                                                            "name_urdu": "فرمان علی",
+                                                                                                            "name_en": "Farman Ali"
                                                                                                           }
                                                                                                         ]
                                                                                                       },
@@ -779,93 +855,51 @@
                                                                                                         "ref": "5047",
                                                                                                         "children": [
                                                                                                           {
-                                                                                                            "id": "abdul_rehman_kz2",
-                                                                                                            "name_urdu": "عبدالرحمن بن محمد خان",
-                                                                                                            "name_en": "Abdul Rehman",
-                                                                                                            "children": [
-                                                                                                              {
-                                                                                                                "id": "muhammad_rizwan_ar",
-                                                                                                                "name_urdu": "محمد رضوان",
-                                                                                                                "name_en": "Muhammad Rizwan"
-                                                                                                              },
-                                                                                                              {
-                                                                                                                "id": "farman_ali",
-                                                                                                                "name_urdu": "فرمان علی",
-                                                                                                                "name_en": "Farman Ali"
-                                                                                                              }
-                                                                                                            ]
+                                                                                                            "id": "nabeel_ahmed_kz",
+                                                                                                            "name_urdu": "نبیل احمد",
+                                                                                                            "name_en": "Nabeel Ahmed"
                                                                                                           },
                                                                                                           {
-                                                                                                            "id": "khaibar_zaman_bk",
-                                                                                                            "name_urdu": "خیبر زمان بن محمد خان",
-                                                                                                            "name_en": "Khaibar Zaman",
-                                                                                                            "children": [
-                                                                                                              {
-                                                                                                                "id": "nabeel_ahmed_kz",
-                                                                                                                "name_urdu": "نبیل احمد",
-                                                                                                                "name_en": "Nabeel Ahmed"
-                                                                                                              },
-                                                                                                              {
-                                                                                                                "id": "shakeel_ahmed_kz",
-                                                                                                                "name_urdu": "شکیل احمد",
-                                                                                                                "name_en": "Shakeel Ahmed"
-                                                                                                              },
-                                                                                                              {
-                                                                                                                "id": "nazeer_ahmed_kz",
-                                                                                                                "name_urdu": "نذیر احمد",
-                                                                                                                "name_en": "Nazeer Ahmed"
-                                                                                                              },
-                                                                                                              {
-                                                                                                                "id": "muhammad_ibrar",
-                                                                                                                "name_urdu": "محمد ابرار",
-                                                                                                                "name_en": "Muhammad Ibrar"
-                                                                                                              },
-                                                                                                              {
-                                                                                                                "id": "anwar_zaman_kz",
-                                                                                                                "name_urdu": "انور زمان",
-                                                                                                                "name_en": "Anwar Zaman"
-                                                                                                              },
-                                                                                                              {
-                                                                                                                "id": "muhammad_shabbir",
-                                                                                                                "name_urdu": "محمد شبیر",
-                                                                                                                "name_en": "Muhammad Shabbir"
-                                                                                                              }
-                                                                                                            ]
+                                                                                                            "id": "shakeel_ahmed_kz",
+                                                                                                            "name_urdu": "شکیل احمد",
+                                                                                                            "name_en": "Shakeel Ahmed"
                                                                                                           },
                                                                                                           {
-                                                                                                            "id": "abdul_rehman_kz",
-                                                                                                            "name_urdu": "عبدالرحمن",
-                                                                                                            "name_en": "Abdul Rehman",
-                                                                                                            "ref": "5047",
-                                                                                                            "children": [
-                                                                                                              {
-                                                                                                                "id": "muhammad_arif",
-                                                                                                                "name_urdu": "محمد عارف",
-                                                                                                                "name_en": "Muhammad Arif"
-                                                                                                              },
-                                                                                                              {
-                                                                                                                "id": "abdul_malik",
-                                                                                                                "name_urdu": "عبدالمالک",
-                                                                                                                "name_en": "Abdul Malik"
-                                                                                                              },
-                                                                                                              {
-                                                                                                                "id": "khaliq_ad",
-                                                                                                                "name_urdu": "خالق",
-                                                                                                                "name_en": "Khaliq"
-                                                                                                              },
-                                                                                                              {
-                                                                                                                "id": "waris",
-                                                                                                                "name_urdu": "وارث",
-                                                                                                                "name_en": "Waris",
-                                                                                                                "children": [
-                                                                                                                  {
-                                                                                                                    "id": "sajid_muhammad_w",
-                                                                                                                    "name_urdu": "ساجد محمد",
-                                                                                                                    "name_en": "Sajid Muhammad"
-                                                                                                                  }
-                                                                                                                ]
-                                                                                                              }
-                                                                                                            ]
+                                                                                                            "id": "nazeer_ahmed_kz",
+                                                                                                            "name_urdu": "نذیر احمد",
+                                                                                                            "name_en": "Nazeer Ahmed"
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "id": "muhammad_ibrar",
+                                                                                                            "name_urdu": "محمد ابرار",
+                                                                                                            "name_en": "Muhammad Ibrar"
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "id": "anwar_zaman_kz",
+                                                                                                            "name_urdu": "انور زمان",
+                                                                                                            "name_en": "Anwar Zaman"
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "id": "muhammad_shabbir",
+                                                                                                            "name_urdu": "محمد شبیر",
+                                                                                                            "name_en": "Muhammad Shabbir"
+                                                                                                          }
+                                                                                                        ]
+                                                                                                      },
+                                                                                                      {
+                                                                                                        "id": "haider_zaman_az",
+                                                                                                        "name_urdu": "حیدر زمان",
+                                                                                                        "name_en": "Haider Zaman",
+                                                                                                        "children": [
+                                                                                                          {
+                                                                                                            "id": "raees_ahmed",
+                                                                                                            "name_urdu": "رئیس احمد",
+                                                                                                            "name_en": "Raees Ahmed"
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "id": "sajjad_ahmed",
+                                                                                                            "name_urdu": "سجاد احمد",
+                                                                                                            "name_en": "Sajjad Ahmed"
                                                                                                           }
                                                                                                         ]
                                                                                                       },
@@ -884,23 +918,6 @@
                                                                                                             "id": "nisar_ahmed_az",
                                                                                                             "name_urdu": "نثار احمد",
                                                                                                             "name_en": "Nisar Ahmed"
-                                                                                                          },
-                                                                                                          {
-                                                                                                            "id": "haider_zaman_az",
-                                                                                                            "name_urdu": "حیدر زمان",
-                                                                                                            "name_en": "Haider Zaman",
-                                                                                                            "children": [
-                                                                                                              {
-                                                                                                                "id": "raees_ahmed",
-                                                                                                                "name_urdu": "رئیس احمد",
-                                                                                                                "name_en": "Raees Ahmed"
-                                                                                                              },
-                                                                                                              {
-                                                                                                                "id": "sajjad_ahmed",
-                                                                                                                "name_urdu": "سجاد احمد",
-                                                                                                                "name_en": "Sajjad Ahmed"
-                                                                                                              }
-                                                                                                            ]
                                                                                                           }
                                                                                                         ]
                                                                                                       }
@@ -970,6 +987,49 @@
                                                                                                     "ref": "5044",
                                                                                                     "children": [
                                                                                                       {
+                                                                                                        "id": "muhammad_zaman_bstn",
+                                                                                                        "name_urdu": "محمد زمان",
+                                                                                                        "name_en": "Muhammad Zaman",
+                                                                                                        "children": [
+                                                                                                          {
+                                                                                                            "id": "miskin_bstn",
+                                                                                                            "name_urdu": "مسکین",
+                                                                                                            "name_en": "Miskin"
+                                                                                                          }
+                                                                                                        ]
+                                                                                                      },
+                                                                                                      {
+                                                                                                        "id": "gulistan_bstn",
+                                                                                                        "name_urdu": "گلستان",
+                                                                                                        "name_en": "Gulistan",
+                                                                                                        "children": [
+                                                                                                          {
+                                                                                                            "id": "muhammad_irshad_bstn",
+                                                                                                            "name_urdu": "محمد ارشاد",
+                                                                                                            "name_en": "Muhammad Irshad"
+                                                                                                          }
+                                                                                                        ]
+                                                                                                      }
+                                                                                                    ]
+                                                                                                  },
+                                                                                                  {
+                                                                                                    "id": "samundar_khan",
+                                                                                                    "name_urdu": "سمندر خان",
+                                                                                                    "name_en": "Samundar Khan",
+                                                                                                    "children": [
+                                                                                                      {
+                                                                                                        "id": "khani_zaman_ad",
+                                                                                                        "name_urdu": "خانی زمان",
+                                                                                                        "name_en": "Khani Zaman",
+                                                                                                        "la_walad": true
+                                                                                                      },
+                                                                                                      {
+                                                                                                        "id": "mir_zaman_ad",
+                                                                                                        "name_urdu": "میر زمان",
+                                                                                                        "name_en": "Mir Zaman",
+                                                                                                        "la_walad": true
+                                                                                                      },
+                                                                                                      {
                                                                                                         "id": "gul_zaman_bk",
                                                                                                         "name_urdu": "گل زمان",
                                                                                                         "name_en": "Gul Zaman",
@@ -987,23 +1047,6 @@
                                                                                                             "note": "کھلہ بٹ گاؤں"
                                                                                                           }
                                                                                                         ]
-                                                                                                      }
-                                                                                                    ]
-                                                                                                  },
-                                                                                                  {
-                                                                                                    "id": "samundar_khan",
-                                                                                                    "name_urdu": "سمندر خان",
-                                                                                                    "name_en": "Samundar Khan",
-                                                                                                    "children": [
-                                                                                                      {
-                                                                                                        "id": "khani_zaman_ad",
-                                                                                                        "name_urdu": "خانی زمان",
-                                                                                                        "name_en": "Khani Zaman"
-                                                                                                      },
-                                                                                                      {
-                                                                                                        "id": "mir_zaman_ad",
-                                                                                                        "name_urdu": "میر زمان",
-                                                                                                        "name_en": "Mir Zaman"
                                                                                                       }
                                                                                                     ]
                                                                                                   }
@@ -1064,7 +1107,83 @@
                                                                                                 "id": "muhammad_ali_nadir",
                                                                                                 "name_urdu": "محمد علی",
                                                                                                 "name_en": "Muhammad Ali",
-                                                                                                "ref": "5048"
+                                                                                                "ref": "5048",
+                                                                                                "children": [
+                                                                                                  {
+                                                                                                    "id": "abdul_rehman_man",
+                                                                                                    "name_urdu": "عبدالرحمن",
+                                                                                                    "name_en": "Abdul Rehman",
+                                                                                                    "children": [
+                                                                                                      {
+                                                                                                        "id": "muhammad_iqbal_man",
+                                                                                                        "name_urdu": "محمد اقبال",
+                                                                                                        "name_en": "Muhammad Iqbal",
+                                                                                                        "children": [
+                                                                                                          {
+                                                                                                            "id": "manzoor_man",
+                                                                                                            "name_urdu": "منظور",
+                                                                                                            "name_en": "Manzoor",
+                                                                                                            "children": [
+                                                                                                              {
+                                                                                                                "id": "ahmad_ali_man",
+                                                                                                                "name_urdu": "احمد علی",
+                                                                                                                "name_en": "Ahmad Ali"
+                                                                                                              },
+                                                                                                              {
+                                                                                                                "id": "anas_ali_man",
+                                                                                                                "name_urdu": "انس علی",
+                                                                                                                "name_en": "Anas Ali"
+                                                                                                              }
+                                                                                                            ]
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "id": "nafees_iqbal_man",
+                                                                                                            "name_urdu": "نفیس اقبال",
+                                                                                                            "name_en": "Nafees Iqbal"
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "id": "mudassir_iqbal_man",
+                                                                                                            "name_urdu": "مدثر اقبال",
+                                                                                                            "name_en": "Mudassir Iqbal"
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "id": "shahid_iqbal_man",
+                                                                                                            "name_urdu": "شاہد اقبال",
+                                                                                                            "name_en": "Shahid Iqbal"
+                                                                                                          }
+                                                                                                        ]
+                                                                                                      },
+                                                                                                      {
+                                                                                                        "id": "abdul_razzaq_man",
+                                                                                                        "name_urdu": "عبدالرزاق",
+                                                                                                        "name_en": "Abdul Razzaq",
+                                                                                                        "children": [
+                                                                                                          {
+                                                                                                            "id": "nadeem_man",
+                                                                                                            "name_urdu": "ندیم",
+                                                                                                            "name_en": "Nadeem"
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "id": "waseem_man",
+                                                                                                            "name_urdu": "وسیم",
+                                                                                                            "name_en": "Waseem"
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "id": "tauseef_man",
+                                                                                                            "name_urdu": "توصیف",
+                                                                                                            "name_en": "Tauseef"
+                                                                                                          }
+                                                                                                        ]
+                                                                                                      }
+                                                                                                    ]
+                                                                                                  },
+                                                                                                  {
+                                                                                                    "id": "muhammad_alam_man",
+                                                                                                    "name_urdu": "محمد عالم",
+                                                                                                    "name_en": "Muhammad Alam",
+                                                                                                    "la_walad": true
+                                                                                                  }
+                                                                                                ]
                                                                                               }
                                                                                             ]
                                                                                           },
@@ -1101,78 +1220,28 @@
                                                                                                 "children": [
                                                                                                   {
                                                                                                     "id": "mir_sultan_mk",
-                                                                                                    "name_urdu": "میر سلطان بن محمد خان",
-                                                                                                    "name_en": "Mir Sultan bin Muhammad Khan",
-                                                                                                    "ref": "5046",
-                                                                                                    "clan": "ملتان جلال",
+                                                                                                    "name_urdu": "میر سلطان",
+                                                                                                    "name_en": "Mir Sultan",
                                                                                                     "children": [
                                                                                                       {
-                                                                                                        "id": "shaukat_zaman",
-                                                                                                        "name_urdu": "شوکت زمان",
-                                                                                                        "name_en": "Shaukat Zaman",
+                                                                                                        "id": "javed_ms",
+                                                                                                        "name_urdu": "جاوید",
+                                                                                                        "name_en": "Javed",
                                                                                                         "children": [
                                                                                                           {
-                                                                                                            "id": "mujtaba_ms",
-                                                                                                            "name_urdu": "مجتبیٰ",
-                                                                                                            "name_en": "Mujtaba"
-                                                                                                          }
-                                                                                                        ]
-                                                                                                      },
-                                                                                                      {
-                                                                                                        "id": "habib_rehman_ms",
-                                                                                                        "name_urdu": "حبیب الرحمن",
-                                                                                                        "name_en": "Habib-ur-Rehman",
-                                                                                                        "children": [
-                                                                                                          {
-                                                                                                            "id": "zia_muhammad",
-                                                                                                            "name_urdu": "ضیاء محمد",
-                                                                                                            "name_en": "Zia Muhammad"
+                                                                                                            "id": "shahid_jv",
+                                                                                                            "name_urdu": "شاہد",
+                                                                                                            "name_en": "Shahid"
                                                                                                           },
                                                                                                           {
-                                                                                                            "id": "muhammad_amir_ms",
-                                                                                                            "name_urdu": "محمد امیر",
-                                                                                                            "name_en": "Muhammad Amir"
-                                                                                                          }
-                                                                                                        ]
-                                                                                                      },
-                                                                                                      {
-                                                                                                        "id": "khalil_rehman",
-                                                                                                        "name_urdu": "خلیل الرحمن",
-                                                                                                        "name_en": "Khalil-ur-Rehman"
-                                                                                                      },
-                                                                                                      {
-                                                                                                        "id": "sabir_zaman",
-                                                                                                        "name_urdu": "صابر زمان",
-                                                                                                        "name_en": "Sabir Zaman",
-                                                                                                        "children": [
-                                                                                                          {
-                                                                                                            "id": "muhammad_shoaib",
-                                                                                                            "name_urdu": "محمد شعیب",
-                                                                                                            "name_en": "Muhammad Shoaib",
-                                                                                                            "children": [
-                                                                                                              {
-                                                                                                                "id": "muhammad_idrees",
-                                                                                                                "name_urdu": "محمد ادریس",
-                                                                                                                "name_en": "Muhammad Idrees"
-                                                                                                              }
-                                                                                                            ]
+                                                                                                            "id": "qasim_jv",
+                                                                                                            "name_urdu": "قاسم",
+                                                                                                            "name_en": "Qasim"
                                                                                                           },
                                                                                                           {
-                                                                                                            "id": "muhammad_azam",
-                                                                                                            "name_urdu": "محمد اعظم",
-                                                                                                            "name_en": "Muhammad Azam",
-                                                                                                            "children": [
-                                                                                                              {
-                                                                                                                "id": "muhammad_siddique_ms",
-                                                                                                                "name_urdu": "محمد صدیق",
-                                                                                                                "name_en": "Muhammad Siddique"
-                                                                                                              }
-                                                                                                            ]
-                                                                                                          },
-                                                                                                          {
-                                                                                                            "id": "muhammad_usman_ms",
-                                                                                                            "name_urdu": "محمد عثمان",
-                                                                                                            "name_en": "Muhammad Usman"
+                                                                                                            "id": "asim_jv",
+                                                                                                            "name_urdu": "عاصم",
+                                                                                                            "name_en": "Asim"
                                                                                                           }
                                                                                                         ]
                                                                                                       }
@@ -1285,12 +1354,8 @@
                                                                                                   {
                                                                                                     "id": "sardar_muhammad",
                                                                                                     "name_urdu": "سردار محمد",
-                                                                                                    "name_en": "Sardar Muhammad"
-                                                                                                  },
-                                                                                                  {
-                                                                                                    "id": "madad_b",
-                                                                                                    "name_urdu": "مدد",
-                                                                                                    "name_en": "Madad"
+                                                                                                    "name_en": "Sardar Muhammad",
+                                                                                                    "la_walad": true
                                                                                                   }
                                                                                                 ]
                                                                                               },
@@ -1334,19 +1399,71 @@
                                                                                                   {
                                                                                                     "id": "jahangir",
                                                                                                     "name_urdu": "جہانگیر",
-                                                                                                    "name_en": "Jahangir"
-                                                                                                  },
-                                                                                                  {
-                                                                                                    "id": "madad_f",
-                                                                                                    "name_urdu": "مدد",
-                                                                                                    "name_en": "Madad"
+                                                                                                    "name_en": "Jahangir",
+                                                                                                    "la_walad": true
                                                                                                   }
                                                                                                 ]
                                                                                               },
                                                                                               {
                                                                                                 "id": "wali_muhammad",
                                                                                                 "name_urdu": "ولی محمد",
-                                                                                                "name_en": "Wali Muhammad"
+                                                                                                "name_en": "Wali Muhammad",
+                                                                                                "children": [
+                                                                                                  {
+                                                                                                    "id": "wali_ahmed_wm",
+                                                                                                    "name_urdu": "ولی احمد",
+                                                                                                    "name_en": "Wali Ahmed",
+                                                                                                    "la_walad": true
+                                                                                                  },
+                                                                                                  {
+                                                                                                    "id": "muhammad_siddique_wm",
+                                                                                                    "name_urdu": "محمد صدیق",
+                                                                                                    "name_en": "Muhammad Siddique",
+                                                                                                    "children": [
+                                                                                                      {
+                                                                                                        "id": "imtiaz_wm",
+                                                                                                        "name_urdu": "امتیاز",
+                                                                                                        "name_en": "Imtiaz",
+                                                                                                        "children": [
+                                                                                                          {
+                                                                                                            "id": "abdul_mateen_wm",
+                                                                                                            "name_urdu": "عبدالمتین",
+                                                                                                            "name_en": "Abdul Mateen"
+                                                                                                          }
+                                                                                                        ]
+                                                                                                      },
+                                                                                                      {
+                                                                                                        "id": "ijaz_wm",
+                                                                                                        "name_urdu": "اعجاز",
+                                                                                                        "name_en": "Ijaz"
+                                                                                                      },
+                                                                                                      {
+                                                                                                        "id": "tauseef_wm",
+                                                                                                        "name_urdu": "توصیف",
+                                                                                                        "name_en": "Tauseef"
+                                                                                                      }
+                                                                                                    ]
+                                                                                                  },
+                                                                                                  {
+                                                                                                    "id": "atar_zaman_wm",
+                                                                                                    "name_urdu": "عطر زمان",
+                                                                                                    "name_en": "Atar Zaman",
+                                                                                                    "children": [
+                                                                                                      {
+                                                                                                        "id": "fida_muhammad_wm",
+                                                                                                        "name_urdu": "فدا محمد",
+                                                                                                        "name_en": "Fida Muhammad",
+                                                                                                        "children": [
+                                                                                                          {
+                                                                                                            "id": "usama_wm",
+                                                                                                            "name_urdu": "اسامہ",
+                                                                                                            "name_en": "Usama"
+                                                                                                          }
+                                                                                                        ]
+                                                                                                      }
+                                                                                                    ]
+                                                                                                  }
+                                                                                                ]
                                                                                               },
                                                                                               {
                                                                                                 "id": "gul_muhammad_ag",
@@ -1443,7 +1560,53 @@
                                                                                                             "id": "bashir_ahmed_k",
                                                                                                             "name_urdu": "بشیر احمد",
                                                                                                             "name_en": "Bashir Ahmed",
-                                                                                                            "ref": "5049"
+                                                                                                            "ref": "5049",
+                                                                                                            "children": [
+                                                                                                              {
+                                                                                                                "id": "muhammad_ibrahim_ba",
+                                                                                                                "name_urdu": "محمد ابراہیم",
+                                                                                                                "name_en": "Muhammad Ibrahim",
+                                                                                                                "children": [
+                                                                                                                  {
+                                                                                                                    "id": "muhammad_zubair_ba",
+                                                                                                                    "name_urdu": "محمد زبیر",
+                                                                                                                    "name_en": "Muhammad Zubair"
+                                                                                                                  },
+                                                                                                                  {
+                                                                                                                    "id": "muhammad_masood_ba",
+                                                                                                                    "name_urdu": "محمد مسعود",
+                                                                                                                    "name_en": "Muhammad Masood"
+                                                                                                                  },
+                                                                                                                  {
+                                                                                                                    "id": "habib_ahmed_ba",
+                                                                                                                    "name_urdu": "حبیب احمد",
+                                                                                                                    "name_en": "Habib Ahmed"
+                                                                                                                  }
+                                                                                                                ]
+                                                                                                              },
+                                                                                                              {
+                                                                                                                "id": "muhammad_rafiq_ba",
+                                                                                                                "name_urdu": "محمد رفیق",
+                                                                                                                "name_en": "Muhammad Rafiq",
+                                                                                                                "children": [
+                                                                                                                  {
+                                                                                                                    "id": "mahmood_ahmed_ba",
+                                                                                                                    "name_urdu": "محمود احمد",
+                                                                                                                    "name_en": "Mahmood Ahmed"
+                                                                                                                  },
+                                                                                                                  {
+                                                                                                                    "id": "hasnain_ahmed_ba",
+                                                                                                                    "name_urdu": "حسنین احمد",
+                                                                                                                    "name_en": "Hasnain Ahmed"
+                                                                                                                  }
+                                                                                                                ]
+                                                                                                              },
+                                                                                                              {
+                                                                                                                "id": "muhammad_saghir_ba",
+                                                                                                                "name_urdu": "محمد صغیر",
+                                                                                                                "name_en": "Muhammad Saghir"
+                                                                                                              }
+                                                                                                            ]
                                                                                                           },
                                                                                                           {
                                                                                                             "id": "wazir_muhammad",
@@ -1479,8 +1642,8 @@
                                                                                                               },
                                                                                                               {
                                                                                                                 "id": "farrukh",
-                                                                                                                "name_urdu": "فرخ",
-                                                                                                                "name_en": "Farrukh"
+                                                                                                                "name_urdu": "محمد فرخ وزیر",
+                                                                                                                "name_en": "Muhammad Farrukh Wazir"
                                                                                                               }
                                                                                                             ]
                                                                                                           }
@@ -1567,14 +1730,7 @@
                                                                                                           {
                                                                                                             "id": "muhammad_rashid_sy",
                                                                                                             "name_urdu": "محمد رشید",
-                                                                                                            "name_en": "Muhammad Rashid",
-                                                                                                            "children": [
-                                                                                                              {
-                                                                                                                "id": "muhammad_rafiq_sy",
-                                                                                                                "name_urdu": "محمد رفیق",
-                                                                                                                "name_en": "Muhammad Rafiq"
-                                                                                                              }
-                                                                                                            ]
+                                                                                                            "name_en": "Muhammad Rashid"
                                                                                                           },
                                                                                                           {
                                                                                                             "id": "aziz_rehman_sy",
@@ -1589,9 +1745,15 @@
                                                                                                               {
                                                                                                                 "id": "muhammad_shafiq_sy",
                                                                                                                 "name_urdu": "محمد شفیق",
-                                                                                                                "name_en": "Muhammad Shafiq"
+                                                                                                                "name_en": "Muhammad Shafiq",
+                                                                                                                "la_walad": true
                                                                                                               }
                                                                                                             ]
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "id": "muhammad_rafiq_sy",
+                                                                                                            "name_urdu": "محمد رفیق",
+                                                                                                            "name_en": "Muhammad Rafiq"
                                                                                                           }
                                                                                                         ]
                                                                                                       },
@@ -1684,7 +1846,8 @@
                                                                                                             "id": "taj_muhammad",
                                                                                                             "name_urdu": "تاج محمد",
                                                                                                             "name_en": "Taj Muhammad",
-                                                                                                            "note": "مرحوم"
+                                                                                                            "note": "مرحوم",
+                                                                                                            "la_walad": true
                                                                                                           }
                                                                                                         ]
                                                                                                       }
@@ -1711,7 +1874,8 @@
                                                                                                       {
                                                                                                         "id": "muhammad_sadiq_lulah",
                                                                                                         "name_urdu": "محمد صادق",
-                                                                                                        "name_en": "Muhammad Sadiq Lulah"
+                                                                                                        "name_en": "Muhammad Sadiq Lulah",
+                                                                                                        "la_walad": true
                                                                                                       }
                                                                                                     ]
                                                                                                   },
@@ -1745,47 +1909,43 @@
                                                                                                                 ]
                                                                                                               },
                                                                                                               {
+                                                                                                                "id": "muhammad_jamil_az",
+                                                                                                                "name_urdu": "محمد جمیل",
+                                                                                                                "name_en": "Muhammad Jamil",
+                                                                                                                "children": [
+                                                                                                                  {
+                                                                                                                    "id": "wajid",
+                                                                                                                    "name_urdu": "واجد",
+                                                                                                                    "name_en": "Wajid"
+                                                                                                                  }
+                                                                                                                ]
+                                                                                                              },
+                                                                                                              {
                                                                                                                 "id": "shakeel_ahmed_az",
                                                                                                                 "name_urdu": "شکیل احمد",
                                                                                                                 "name_en": "Shakeel Ahmed",
                                                                                                                 "children": [
                                                                                                                   {
-                                                                                                                    "id": "muhammad_jamil_az",
-                                                                                                                    "name_urdu": "محمد جمیل",
-                                                                                                                    "name_en": "Muhammad Jamil",
-                                                                                                                    "children": [
-                                                                                                                      {
-                                                                                                                        "id": "wajid",
-                                                                                                                        "name_urdu": "واجد",
-                                                                                                                        "name_en": "Wajid"
-                                                                                                                      }
-                                                                                                                    ]
+                                                                                                                    "id": "muhammad_aqeel",
+                                                                                                                    "name_urdu": "محمد عقیل",
+                                                                                                                    "name_en": "Muhammad Aqeel"
+                                                                                                                  },
+                                                                                                                  {
+                                                                                                                    "id": "muhammad_zeeshan",
+                                                                                                                    "name_urdu": "محمد ذیشان",
+                                                                                                                    "name_en": "Muhammad Zeeshan"
                                                                                                                   }
                                                                                                                 ]
                                                                                                               },
                                                                                                               {
+                                                                                                                "id": "naveed_akhtar",
+                                                                                                                "name_urdu": "نوید اختر",
+                                                                                                                "name_en": "Naveed Akhtar"
+                                                                                                              },
+                                                                                                              {
                                                                                                                 "id": "wahid_hussain",
                                                                                                                 "name_urdu": "واحد حسین",
-                                                                                                                "name_en": "Wahid Hussain",
-                                                                                                                "children": [
-                                                                                                                  {
-                                                                                                                    "id": "naveed_akhtar",
-                                                                                                                    "name_urdu": "نوید اختر",
-                                                                                                                    "name_en": "Naveed Akhtar",
-                                                                                                                    "children": [
-                                                                                                                      {
-                                                                                                                        "id": "muhammad_aqeel",
-                                                                                                                        "name_urdu": "محمد عقیل",
-                                                                                                                        "name_en": "Muhammad Aqeel"
-                                                                                                                      },
-                                                                                                                      {
-                                                                                                                        "id": "muhammad_zeeshan",
-                                                                                                                        "name_urdu": "محمد ذیشان",
-                                                                                                                        "name_en": "Muhammad Zeeshan"
-                                                                                                                      }
-                                                                                                                    ]
-                                                                                                                  }
-                                                                                                                ]
+                                                                                                                "name_en": "Wahid Hussain"
                                                                                                               }
                                                                                                             ]
                                                                                                           },
@@ -1803,6 +1963,21 @@
                                                                                                                     "id": "muhammad_mudassir",
                                                                                                                     "name_urdu": "محمد مدثر",
                                                                                                                     "name_en": "Muhammad Mudassir"
+                                                                                                                  },
+                                                                                                                  {
+                                                                                                                    "id": "abdul_wahab",
+                                                                                                                    "name_urdu": "عبدالوہاب",
+                                                                                                                    "name_en": "Abdul Wahab"
+                                                                                                                  },
+                                                                                                                  {
+                                                                                                                    "id": "ali_imran",
+                                                                                                                    "name_urdu": "علی عمران",
+                                                                                                                    "name_en": "Ali Imran"
+                                                                                                                  },
+                                                                                                                  {
+                                                                                                                    "id": "abdul_rafi",
+                                                                                                                    "name_urdu": "عبدالرافع",
+                                                                                                                    "name_en": "Abdul Rafi"
                                                                                                                   }
                                                                                                                 ]
                                                                                                               },
@@ -1814,31 +1989,12 @@
                                                                                                               {
                                                                                                                 "id": "sajid_mehmood_az",
                                                                                                                 "name_urdu": "ساجد محمود",
-                                                                                                                "name_en": "Sajid Mahmood",
-                                                                                                                "children": [
-                                                                                                                  {
-                                                                                                                    "id": "majid",
-                                                                                                                    "name_urdu": "ماجد",
-                                                                                                                    "name_en": "Majid",
-                                                                                                                    "children": [
-                                                                                                                      {
-                                                                                                                        "id": "abdul_wahab",
-                                                                                                                        "name_urdu": "عبدالوہاب",
-                                                                                                                        "name_en": "Abdul Wahab"
-                                                                                                                      },
-                                                                                                                      {
-                                                                                                                        "id": "ali_imran",
-                                                                                                                        "name_urdu": "علی عمران",
-                                                                                                                        "name_en": "Ali Imran"
-                                                                                                                      },
-                                                                                                                      {
-                                                                                                                        "id": "abdul_rafi",
-                                                                                                                        "name_urdu": "عبدالرافع",
-                                                                                                                        "name_en": "Abdul Rafi"
-                                                                                                                      }
-                                                                                                                    ]
-                                                                                                                  }
-                                                                                                                ]
+                                                                                                                "name_en": "Sajid Mahmood"
+                                                                                                              },
+                                                                                                              {
+                                                                                                                "id": "majid",
+                                                                                                                "name_urdu": "ماجد",
+                                                                                                                "name_en": "Majid"
                                                                                                               },
                                                                                                               {
                                                                                                                 "id": "rashid_az",
@@ -1849,8 +2005,9 @@
                                                                                                           },
                                                                                                           {
                                                                                                             "id": "muhammad_taj",
-                                                                                                            "name_urdu": "محمد تاج الدولہ",
-                                                                                                            "name_en": "Muhammad Taj ud-Daula"
+                                                                                                            "name_urdu": "محمد تاج",
+                                                                                                            "name_en": "Muhammad Taj",
+                                                                                                            "la_walad": true
                                                                                                           },
                                                                                                           {
                                                                                                             "id": "fida_muhammad",
@@ -2061,7 +2218,8 @@
                                                                                                           {
                                                                                                             "id": "__khilqat_rehm",
                                                                                                             "name_urdu": "محمد جاوید",
-                                                                                                            "name_en": "Muhammad Javed"
+                                                                                                            "name_en": "Muhammad Javed",
+                                                                                                            "la_walad": true
                                                                                                           },
                                                                                                           {
                                                                                                             "id": "__khilqat__1",
@@ -2193,6 +2351,12 @@
                                                                                                         "name_urdu": "خلقت الرحمن"
                                                                                                       }
                                                                                                     ]
+                                                                                                  },
+                                                                                                  {
+                                                                                                    "id": "muhammad_kalu",
+                                                                                                    "name_urdu": "محمد",
+                                                                                                    "name_en": "Muhammad",
+                                                                                                    "la_walad": true
                                                                                                   }
                                                                                                 ]
                                                                                               },
@@ -2204,7 +2368,8 @@
                                                                                               {
                                                                                                 "id": "child_bakhtawar",
                                                                                                 "name_urdu": "مٹھا",
-                                                                                                "name_en": "Mitha"
+                                                                                                "name_en": "Mitha",
+                                                                                                "la_walad": true
                                                                                               }
                                                                                             ]
                                                                                           }
@@ -2259,176 +2424,172 @@
                                                                                         ]
                                                                                       },
                                                                                       {
-                                                                                        "id": "faiz_alam_mg",
+                                                                                        "id": "faiz_alam_bmg",
                                                                                         "name_urdu": "فیض عالم",
                                                                                         "name_en": "Faiz Alam",
-                                                                                        "ref": "5060",
                                                                                         "children": [
                                                                                           {
-                                                                                            "id": "muhammad_khan_mg",
-                                                                                            "name_urdu": "محمد خان",
-                                                                                            "name_en": "Muhammad Khan",
-                                                                                            "ref": "5060",
+                                                                                            "id": "muhammad_bashir_mg",
+                                                                                            "name_urdu": "محمد بشیر",
+                                                                                            "name_en": "Muhammad Bashir",
+                                                                                            "la_walad": true
+                                                                                          },
+                                                                                          {
+                                                                                            "id": "muhammad_yaqub_mg",
+                                                                                            "name_urdu": "محمد یعقوب",
+                                                                                            "name_en": "Muhammad Yaqub",
                                                                                             "children": [
                                                                                               {
-                                                                                                "id": "miskin",
-                                                                                                "name_urdu": "مسکین",
-                                                                                                "name_en": "Miskin",
+                                                                                                "id": "muhammad_ibrahim_mg",
+                                                                                                "name_urdu": "محمد ابراہیم",
+                                                                                                "name_en": "Muhammad Ibrahim",
                                                                                                 "children": [
                                                                                                   {
-                                                                                                    "id": "abdul_karim_mg",
-                                                                                                    "name_urdu": "عبدالکریم",
-                                                                                                    "name_en": "Abdul Karim"
-                                                                                                  },
-                                                                                                  {
-                                                                                                    "id": "muhammad_waseem",
-                                                                                                    "name_urdu": "محمد وسیم",
-                                                                                                    "name_en": "Muhammad Waseem"
-                                                                                                  },
-                                                                                                  {
-                                                                                                    "id": "muhammad_nadeem_mg",
-                                                                                                    "name_urdu": "محمد ندیم",
-                                                                                                    "name_en": "Muhammad Nadeem"
-                                                                                                  }
-                                                                                                ]
-                                                                                              },
-                                                                                              {
-                                                                                                "id": "muhammad_siddiq_mg",
-                                                                                                "name_urdu": "محمد صدیق",
-                                                                                                "name_en": "Muhammad Siddiq",
-                                                                                                "children": [
-                                                                                                  {
-                                                                                                    "id": "muhammad_rafiq_mg",
-                                                                                                    "name_urdu": "محمد رفیق",
-                                                                                                    "name_en": "Muhammad Rafiq"
-                                                                                                  },
-                                                                                                  {
-                                                                                                    "id": "maqsood_mg",
-                                                                                                    "name_urdu": "مقصود",
-                                                                                                    "name_en": "Maqsood"
-                                                                                                  },
-                                                                                                  {
-                                                                                                    "id": "muhammad_shakeel_mg",
-                                                                                                    "name_urdu": "محمد شکیل",
-                                                                                                    "name_en": "Muhammad Shakeel"
+                                                                                                    "id": "daniyal_mg",
+                                                                                                    "name_urdu": "دانیال",
+                                                                                                    "name_en": "Daniyal"
                                                                                                   }
                                                                                                 ]
                                                                                               }
                                                                                             ]
                                                                                           },
                                                                                           {
-                                                                                            "id": "faiz_alam_bmg",
-                                                                                            "name_urdu": "فیض عالم بن محمد گل",
-                                                                                            "name_en": "Faiz Alam bin Muhammad Gul",
+                                                                                            "id": "muhammad_ismail_mg",
+                                                                                            "name_urdu": "محمد اسماعیل",
+                                                                                            "name_en": "Muhammad Ismail",
                                                                                             "children": [
                                                                                               {
-                                                                                                "id": "muhammad_bashir_mg",
-                                                                                                "name_urdu": "محمد بشیر",
-                                                                                                "name_en": "Muhammad Bashir",
-                                                                                                "note": "لاڈولہ",
+                                                                                                "id": "muhammad_jamil_mg",
+                                                                                                "name_urdu": "محمد جمیل",
+                                                                                                "name_en": "Muhammad Jamil",
                                                                                                 "children": [
                                                                                                   {
-                                                                                                    "id": "muhammad_yaqub_mg",
-                                                                                                    "name_urdu": "محمد یعقوب",
-                                                                                                    "name_en": "Muhammad Yaqub",
-                                                                                                    "children": [
-                                                                                                      {
-                                                                                                        "id": "muhammad_ibrahim_mg",
-                                                                                                        "name_urdu": "محمد ابراہیم",
-                                                                                                        "name_en": "Muhammad Ibrahim",
-                                                                                                        "children": [
-                                                                                                          {
-                                                                                                            "id": "daniyal_mg",
-                                                                                                            "name_urdu": "دانیال",
-                                                                                                            "name_en": "Daniyal"
-                                                                                                          }
-                                                                                                        ]
-                                                                                                      }
-                                                                                                    ]
+                                                                                                    "id": "latif",
+                                                                                                    "name_urdu": "لطیف",
+                                                                                                    "name_en": "Latif"
                                                                                                   },
                                                                                                   {
-                                                                                                    "id": "muhammad_ismail_mg",
-                                                                                                    "name_urdu": "محمد اسماعیل",
-                                                                                                    "name_en": "Muhammad Ismail",
-                                                                                                    "children": [
-                                                                                                      {
-                                                                                                        "id": "muhammad_jamil_mg",
-                                                                                                        "name_urdu": "محمد جمیل",
-                                                                                                        "name_en": "Muhammad Jamil",
-                                                                                                        "children": [
-                                                                                                          {
-                                                                                                            "id": "latif",
-                                                                                                            "name_urdu": "لطیف",
-                                                                                                            "name_en": "Latif"
-                                                                                                          },
-                                                                                                          {
-                                                                                                            "id": "shamail",
-                                                                                                            "name_urdu": "شمائل",
-                                                                                                            "name_en": "Shamail"
-                                                                                                          },
-                                                                                                          {
-                                                                                                            "id": "arif_mg",
-                                                                                                            "name_urdu": "عارف",
-                                                                                                            "name_en": "Arif"
-                                                                                                          }
-                                                                                                        ]
-                                                                                                      }
-                                                                                                    ]
+                                                                                                    "id": "shamail",
+                                                                                                    "name_urdu": "شمائل",
+                                                                                                    "name_en": "Shamail"
                                                                                                   },
                                                                                                   {
-                                                                                                    "id": "muhammad_ishaq_mg",
-                                                                                                    "name_urdu": "محمد اسحاق",
-                                                                                                    "name_en": "Muhammad Ishaq",
-                                                                                                    "children": [
-                                                                                                      {
-                                                                                                        "id": "muhammad_riaz_mg",
-                                                                                                        "name_urdu": "محمد ریاض",
-                                                                                                        "name_en": "Muhammad Riaz",
-                                                                                                        "children": [
-                                                                                                          {
-                                                                                                            "id": "umair",
-                                                                                                            "name_urdu": "عمیر",
-                                                                                                            "name_en": "Umair"
-                                                                                                          }
-                                                                                                        ]
-                                                                                                      },
-                                                                                                      {
-                                                                                                        "id": "muhammad_fayyaz",
-                                                                                                        "name_urdu": "محمد فیاض",
-                                                                                                        "name_en": "Muhammad Fayyaz",
-                                                                                                        "children": [
-                                                                                                          {
-                                                                                                            "id": "kashif_raza",
-                                                                                                            "name_urdu": "کاشف رضا",
-                                                                                                            "name_en": "Kashif Raza"
-                                                                                                          }
-                                                                                                        ]
-                                                                                                      },
-                                                                                                      {
-                                                                                                        "id": "muhammad_ilyas_mg",
-                                                                                                        "name_urdu": "محمد الیاس",
-                                                                                                        "name_en": "Muhammad Ilyas",
-                                                                                                        "children": [
-                                                                                                          {
-                                                                                                            "id": "hassan_raza",
-                                                                                                            "name_urdu": "حسن رضا",
-                                                                                                            "name_en": "Hassan Raza"
-                                                                                                          },
-                                                                                                          {
-                                                                                                            "id": "ahsan_raza",
-                                                                                                            "name_urdu": "احسن رضا",
-                                                                                                            "name_en": "Ahsan Raza"
-                                                                                                          }
-                                                                                                        ]
-                                                                                                      },
-                                                                                                      {
-                                                                                                        "id": "naseer_alam",
-                                                                                                        "name_urdu": "نصیر عالم",
-                                                                                                        "name_en": "Naseer Alam"
-                                                                                                      }
-                                                                                                    ]
+                                                                                                    "id": "arif_mg",
+                                                                                                    "name_urdu": "عارف",
+                                                                                                    "name_en": "Arif"
                                                                                                   }
                                                                                                 ]
+                                                                                              }
+                                                                                            ]
+                                                                                          },
+                                                                                          {
+                                                                                            "id": "muhammad_ishaq_mg",
+                                                                                            "name_urdu": "محمد اسحاق",
+                                                                                            "name_en": "Muhammad Ishaq",
+                                                                                            "children": [
+                                                                                              {
+                                                                                                "id": "muhammad_riaz_mg",
+                                                                                                "name_urdu": "محمد ریاض",
+                                                                                                "name_en": "Muhammad Riaz",
+                                                                                                "children": [
+                                                                                                  {
+                                                                                                    "id": "umair",
+                                                                                                    "name_urdu": "عمیر",
+                                                                                                    "name_en": "Umair"
+                                                                                                  }
+                                                                                                ]
+                                                                                              },
+                                                                                              {
+                                                                                                "id": "muhammad_fayyaz",
+                                                                                                "name_urdu": "محمد فیاض",
+                                                                                                "name_en": "Muhammad Fayyaz",
+                                                                                                "children": [
+                                                                                                  {
+                                                                                                    "id": "kashif_raza",
+                                                                                                    "name_urdu": "کاشف رضا",
+                                                                                                    "name_en": "Kashif Raza"
+                                                                                                  }
+                                                                                                ]
+                                                                                              },
+                                                                                              {
+                                                                                                "id": "muhammad_ilyas_mg",
+                                                                                                "name_urdu": "محمد الیاس",
+                                                                                                "name_en": "Muhammad Ilyas",
+                                                                                                "children": [
+                                                                                                  {
+                                                                                                    "id": "hassan_raza",
+                                                                                                    "name_urdu": "حسن رضا",
+                                                                                                    "name_en": "Hassan Raza"
+                                                                                                  },
+                                                                                                  {
+                                                                                                    "id": "ahsan_raza",
+                                                                                                    "name_urdu": "احسن رضا",
+                                                                                                    "name_en": "Ahsan Raza"
+                                                                                                  }
+                                                                                                ]
+                                                                                              },
+                                                                                              {
+                                                                                                "id": "naseer_alam",
+                                                                                                "name_urdu": "نصیر عالم",
+                                                                                                "name_en": "Naseer Alam"
+                                                                                              }
+                                                                                            ]
+                                                                                          }
+                                                                                        ],
+                                                                                        "ref": "5060"
+                                                                                      },
+                                                                                      {
+                                                                                        "id": "muhammad_khan_mg",
+                                                                                        "name_urdu": "محمد خان",
+                                                                                        "name_en": "Muhammad Khan",
+                                                                                        "ref": "5060",
+                                                                                        "children": [
+                                                                                          {
+                                                                                            "id": "miskin",
+                                                                                            "name_urdu": "مسکین",
+                                                                                            "name_en": "Miskin",
+                                                                                            "children": [
+                                                                                              {
+                                                                                                "id": "abdul_karim_mg",
+                                                                                                "name_urdu": "عبدالکریم",
+                                                                                                "name_en": "Abdul Karim"
+                                                                                              },
+                                                                                              {
+                                                                                                "id": "muhammad_waseem",
+                                                                                                "name_urdu": "محمد وسیم",
+                                                                                                "name_en": "Muhammad Waseem"
+                                                                                              },
+                                                                                              {
+                                                                                                "id": "muhammad_nadeem_mg",
+                                                                                                "name_urdu": "محمد ندیم",
+                                                                                                "name_en": "Muhammad Nadeem"
+                                                                                              }
+                                                                                            ]
+                                                                                          },
+                                                                                          {
+                                                                                            "id": "muhammad_siddiq_mg",
+                                                                                            "name_urdu": "محمد صدیق",
+                                                                                            "name_en": "Muhammad Siddiq",
+                                                                                            "children": [
+                                                                                              {
+                                                                                                "id": "muhammad_rafiq_mg",
+                                                                                                "name_urdu": "محمد رفیق",
+                                                                                                "name_en": "Muhammad Rafiq"
+                                                                                              },
+                                                                                              {
+                                                                                                "id": "maqsood_mg",
+                                                                                                "name_urdu": "مقصود",
+                                                                                                "name_en": "Maqsood"
+                                                                                              },
+                                                                                              {
+                                                                                                "id": "muhammad_shakeel_mg",
+                                                                                                "name_urdu": "محمد شکیل",
+                                                                                                "name_en": "Muhammad Shakeel"
+                                                                                              },
+                                                                                              {
+                                                                                                "id": "muhammad_nabeel_mg",
+                                                                                                "name_urdu": "محمد نبیل",
+                                                                                                "name_en": "Muhammad Nabeel"
                                                                                               }
                                                                                             ]
                                                                                           }
@@ -2456,8 +2617,13 @@
                                                                                               },
                                                                                               {
                                                                                                 "id": "manzoor_bashir",
-                                                                                                "name_urdu": "منظور بشیر",
-                                                                                                "name_en": "Manzoor Bashir"
+                                                                                                "name_urdu": "منظور",
+                                                                                                "name_en": "Manzoor"
+                                                                                              },
+                                                                                              {
+                                                                                                "id": "shabbir_ke",
+                                                                                                "name_urdu": "شبیر",
+                                                                                                "name_en": "Shabbir"
                                                                                               }
                                                                                             ]
                                                                                           },
@@ -2545,8 +2711,8 @@
                           },
                           {
                             "id": "mabban",
-                            "name_urdu": "مبن",
-                            "name_en": "Mabban"
+                            "name_urdu": "حیال",
+                            "name_en": "Hayal"
                           }
                         ]
                       }
