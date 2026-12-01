@@ -16,6 +16,17 @@
   const submitBtn = form && form.querySelector('button[type="submit"]');
   if (!form) return;
 
+  const personBox = document.getElementById("fb-person");
+  const personClear = document.getElementById("fb-person-clear");
+
+  function clearPerson() {
+    delete form.dataset.personId;
+    delete form.dataset.personLabel;
+    if (personBox) personBox.hidden = true;
+  }
+
+  if (personClear) personClear.addEventListener("click", clearPerson);
+
   form.addEventListener("submit", (ev) => {
     ev.preventDefault();
     const name = document.getElementById("fb-name").value.trim();
@@ -40,6 +51,10 @@
       پیغام: message,
       وقت: new Date().toLocaleString("ur-PK"),
     };
+    const person = form.dataset.personId
+      ? `${form.dataset.personLabel} [${form.dataset.personId}]`
+      : "";
+    if (person) payload["شخص"] = person;
 
     if (contact.includes("@")) {
       payload._replyto = contact;
@@ -63,17 +78,19 @@
       .then(() => {
         setStatus("شکریہ — آپ کا پیغام بھیج دیا گیا۔", "ok");
         form.reset();
+        clearPerson();
       })
       .catch(() => {
         setStatus("براہِ کرم دوبارہ کوشش کریں یا نیچے ای میل استعمال کریں۔", "err");
-        openMailtoFallback({ name, contact, type, message, subject });
+        openMailtoFallback({ name, contact, type, message, subject, person });
       })
       .finally(() => setSubmitting(false));
   });
 
-  function openMailtoFallback({ name, contact, type, message, subject }) {
+  function openMailtoFallback({ name, contact, type, message, subject, person }) {
     const bodyLines = [
       "موضوع: " + (typeLabels[type] || type),
+      person ? "شخص: " + person : "",
       name ? "نام: " + name : "",
       contact ? "رابطہ: " + contact : "",
       "",

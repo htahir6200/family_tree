@@ -545,6 +545,79 @@
 
     const data = idToNode.get(id);
     if (data) showDetail(data, options);
+    updatePersonUrl(id);
+  }
+
+  /** Shareable link: ?p=<person id>. The root person has a plain URL. */
+  function personUrl(id) {
+    const url = new URL(window.location.href);
+    url.hash = "";
+    if (id && payload && id !== payload.tree.id) url.searchParams.set("p", id);
+    else url.searchParams.delete("p");
+    return url.toString();
+  }
+
+  function updatePersonUrl(id) {
+    const next = personUrl(id);
+    if (next !== window.location.href) history.replaceState(null, "", next);
+  }
+
+  function personIdFromUrl() {
+    const id = new URLSearchParams(window.location.search).get("p");
+    return id && idToNode.has(id) ? id : null;
+  }
+
+  /** "name ولد father ولد grandfather" — enough to tell same-named people apart. */
+  function lineageLabel(data, generations = 3) {
+    const parts = [];
+    let cur = data;
+    while (cur && parts.length < generations) {
+      // Names like "عبدالکریم بن کالا خان" already include the father; keep the person's part.
+      parts.push((cur.name_urdu || cur.name_en || cur.id).split(" بن ")[0]);
+      cur = cur.parentRef ? idToNode.get(cur.parentRef) : null;
+    }
+    return parts.join(" ولد ");
+  }
+
+  function sharePerson(data, button) {
+    const url = personUrl(data.id);
+    const title = `${data.name_urdu || data.name_en} — شجرہ نسب`;
+    const done = (msg) => {
+      const original = button.dataset.label;
+      button.textContent = msg;
+      setTimeout(() => (button.textContent = original), 2000);
+    };
+    if (navigator.share && MOBILE) {
+      navigator.share({ title, text: lineageLabel(data), url }).catch(() => {});
+      return;
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(url).then(
+        () => done("لنک کاپی ہو گیا ✓"),
+        () => window.prompt("یہ لنک کاپی کریں:", url)
+      );
+    } else {
+      window.prompt("یہ لنک کاپی کریں:", url);
+    }
+  }
+
+  function reportAboutPerson(data) {
+    const form = document.getElementById("feedback-form");
+    if (!form) return;
+    const label = lineageLabel(data);
+    form.dataset.personId = data.id;
+    form.dataset.personLabel = label;
+    const box = document.getElementById("fb-person");
+    const text = document.getElementById("fb-person-name");
+    if (box && text) {
+      text.textContent = label;
+      box.hidden = false;
+    }
+    const type = document.getElementById("fb-type");
+    if (type) type.value = "correction";
+    document.getElementById("feedback").scrollIntoView({ behavior: "smooth", block: "start" });
+    const msg = document.getElementById("fb-message");
+    if (msg) setTimeout(() => msg.focus({ preventScroll: true }), 400);
   }
 
   function onNodeActivate(ev, d) {
@@ -605,12 +678,19 @@
         <h3><span class="chain-icon" aria-hidden="true">🔗</span> سلسلہ</h3>
         <p class="ancestor-chain">${chain.map(esc).join(" ← ")}</p>
       </div>
+      <div class="detail-actions">
+        <button type="button" class="detail-action" id="share-person" data-label="🔗 لنک شیئر کریں">🔗 لنک شیئر کریں</button>
+        <button type="button" class="detail-action" id="report-person">✏️ اس نام کی تصحیح یا معلومات</button>
+      </div>
     `;
 
     const backBtn = document.getElementById("back-to-tree");
     if (backBtn) {
       backBtn.addEventListener("click", () => scrollToTreePanel(true));
     }
+    const shareBtn = document.getElementById("share-person");
+    shareBtn.addEventListener("click", () => sharePerson(data, shareBtn));
+    document.getElementById("report-person").addEventListener("click", () => reportAboutPerson(data));
 
     if (options.fromTree && MOBILE && !options.fromSearch) {
       detailPanel.scrollIntoView({ behavior: "smooth", block: "nearest" });
@@ -723,13 +803,18 @@
 
         buildIndex(data.tree);
         buildSearchIndex();
-        focusId = data.tree.id;
-        ancestorReveal = ANCESTOR_DEFAULT;
-        expandedIds = new Set([focusId]);
         setupSvg();
-        renderView();
-        showDetail(idToNode.get(focusId), {});
         bindControls();
+        const linked = personIdFromUrl();
+        if (linked) {
+          navigateTo(linked, {});
+        } else {
+          focusId = data.tree.id;
+          ancestorReveal = ANCESTOR_DEFAULT;
+          expandedIds = new Set([focusId]);
+          renderView();
+          showDetail(idToNode.get(focusId), {});
+        }
       })
       .catch((err) => {
         detailPanel.innerHTML = `<div class="detail-placeholder"><span class="placeholder-icon">⚠️</span><p>Error: ${esc(err.message)}</p></div>`;

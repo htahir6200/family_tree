@@ -540,6 +540,62 @@ text.section-label {
 
 .detail-panel dd { color: var(--text); }
 
+.detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.detail-action {
+  flex: 1 1 10rem;
+  min-height: 44px;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(26, 77, 58, 0.5);
+  color: var(--gold-light);
+  font-family: var(--font-urdu);
+  font-size: 0.85rem;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.detail-action:hover {
+  background: rgba(201, 162, 39, 0.15);
+}
+
+.fb-person {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.6rem;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--gold-dim);
+  border-radius: var(--radius);
+  background: rgba(201, 162, 39, 0.1);
+  font-family: var(--font-urdu);
+  font-size: 0.9rem;
+}
+
+.fb-person[hidden] { display: none; }
+
+.fb-person-label { color: var(--gold); }
+
+.fb-person-name {
+  flex: 1 1 auto;
+  color: var(--text);
+}
+
+.fb-person-clear {
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0.25rem 0.4rem;
+}
+
 .detail-panel .ancestors {
   margin-top: 1rem;
   padding-top: 1rem;
