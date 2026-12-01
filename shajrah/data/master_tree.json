@@ -3,8 +3,8 @@
   "title_en": "Qutub Haider Shah Lineage",
   "source_images": 26,
   "stats": {
-    "total_entries": 455,
-    "unique_persons": 455,
+    "total_entries": 461,
+    "unique_persons": 461,
     "max_depth": 28
   },
   "tree": {
@@ -503,6 +503,34 @@
                                                                                                         "id": "muhammad_saleem_fm",
                                                                                                         "name_urdu": "محمد سلیم",
                                                                                                         "name_en": "Muhammad Saleem",
+                                                                                                        "la_walad": true
+                                                                                                      },
+                                                                                                      {
+                                                                                                        "id": "muhammad_akram_fm2",
+                                                                                                        "name_urdu": "محمد اکرم",
+                                                                                                        "name_en": "Muhammad Akram",
+                                                                                                        "children": [
+                                                                                                          {
+                                                                                                            "id": "muhammad_ayub_fm",
+                                                                                                            "name_urdu": "محمد ایوب",
+                                                                                                            "name_en": "Muhammad Ayub"
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "id": "muhammad_mehboob_fm",
+                                                                                                            "name_urdu": "محمد محبوب",
+                                                                                                            "name_en": "Muhammad Mehboob"
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "id": "muhammad_matloob_fm",
+                                                                                                            "name_urdu": "محمد مطلوب",
+                                                                                                            "name_en": "Muhammad Matloob"
+                                                                                                          }
+                                                                                                        ]
+                                                                                                      },
+                                                                                                      {
+                                                                                                        "id": "muhammad_ashraf_fm2",
+                                                                                                        "name_urdu": "محمد اشرف",
+                                                                                                        "name_en": "Muhammad Ashraf",
                                                                                                         "la_walad": true
                                                                                                       }
                                                                                                     ]
@@ -1242,6 +1270,11 @@
                                                                                                             "id": "asim_jv",
                                                                                                             "name_urdu": "عاصم",
                                                                                                             "name_en": "Asim"
+                                                                                                          },
+                                                                                                          {
+                                                                                                            "id": "jani_jv",
+                                                                                                            "name_urdu": "جانی",
+                                                                                                            "name_en": "Jani"
                                                                                                           }
                                                                                                         ]
                                                                                                       }
@@ -2634,26 +2667,6 @@
                                                                                             "note": "گورکی سے اولی",
                                                                                             "children": [
                                                                                               {
-                                                                                                "id": "hanif",
-                                                                                                "name_urdu": "حنیف",
-                                                                                                "name_en": "Hanif"
-                                                                                              },
-                                                                                              {
-                                                                                                "id": "saeed_aj",
-                                                                                                "name_urdu": "سعید",
-                                                                                                "name_en": "Saeed"
-                                                                                              },
-                                                                                              {
-                                                                                                "id": "wahid",
-                                                                                                "name_urdu": "وحید",
-                                                                                                "name_en": "Wahid"
-                                                                                              },
-                                                                                              {
-                                                                                                "id": "hafiz_aj",
-                                                                                                "name_urdu": "حفیظ",
-                                                                                                "name_en": "Hafiz"
-                                                                                              },
-                                                                                              {
                                                                                                 "id": "zumurd",
                                                                                                 "name_urdu": "زمرد",
                                                                                                 "name_en": "Zumurd"
@@ -2675,7 +2688,29 @@
                                                                                           {
                                                                                             "id": "muhammad_yusuf_fd",
                                                                                             "name_urdu": "محمد یوسف",
-                                                                                            "name_en": "Muhammad Yusuf"
+                                                                                            "name_en": "Muhammad Yusuf",
+                                                                                            "children": [
+                                                                                              {
+                                                                                                "id": "hanif",
+                                                                                                "name_urdu": "حنیف",
+                                                                                                "name_en": "Hanif"
+                                                                                              },
+                                                                                              {
+                                                                                                "id": "saeed_aj",
+                                                                                                "name_urdu": "سعید",
+                                                                                                "name_en": "Saeed"
+                                                                                              },
+                                                                                              {
+                                                                                                "id": "wahid",
+                                                                                                "name_urdu": "وحید",
+                                                                                                "name_en": "Wahid"
+                                                                                              },
+                                                                                              {
+                                                                                                "id": "hafiz_aj",
+                                                                                                "name_urdu": "حفیظ",
+                                                                                                "name_en": "Hafiz"
+                                                                                              }
+                                                                                            ]
                                                                                           }
                                                                                         ]
                                                                                       }

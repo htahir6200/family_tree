@@ -86,6 +86,11 @@ syed_alam_sa,فیض عالم,Syed Alam,5042,,sair_alam,24,,False
 muhammad_ashraf_fm,محمد اشرف,Muhammad Ashraf,,,syed_alam_sa,25,,True
 muhammad_akram_fm,محمد اکرم,Muhammad Akram,,,syed_alam_sa,25,,True
 muhammad_saleem_fm,محمد سلیم,Muhammad Saleem,,,syed_alam_sa,25,,True
+muhammad_akram_fm2,محمد اکرم,Muhammad Akram,,,syed_alam_sa,25,,False
+muhammad_ayub_fm,محمد ایوب,Muhammad Ayub,,,muhammad_akram_fm2,26,,False
+muhammad_mehboob_fm,محمد محبوب,Muhammad Mehboob,,,muhammad_akram_fm2,26,,False
+muhammad_matloob_fm,محمد مطلوب,Muhammad Matloob,,,muhammad_akram_fm2,26,,False
+muhammad_ashraf_fm2,محمد اشرف,Muhammad Ashraf,,,syed_alam_sa,25,,True
 faiz_alam_5047,سید عالم,Faiz Alam,5047,,sair_alam,24,,False
 khawaja_muhammad_fa,خواجہ محمد,Khawaja Muhammad,,,faiz_alam_5047,25,,False
 muhammad_anwar_fa,محمد افسر,Muhammad Anwar,,,khawaja_muhammad_fa,26,,False
@@ -211,6 +216,7 @@ javed_ms,جاوید,Javed,,,mir_sultan_mk,25,,False
 shahid_jv,شاہد,Shahid,,,javed_ms,26,,False
 qasim_jv,قاسم,Qasim,,,javed_ms,26,,False
 asim_jv,عاصم,Asim,,,javed_ms,26,,False
+jani_jv,جانی,Jani,,,javed_ms,26,,False
 mayoli,مای ولی,Mai Wali,,,jamaluddin,23,,False
 khadim_ahmad,خادم احمد,Khadim Ahmad,,,mayoli,24,,False
 ramzan_jd,رمضان,Ramzan,,,khadim_ahmad,25,,False
@@ -444,13 +450,13 @@ aurangzeb_ke,اورنگ زیب,Aurangzeb,,,karam_elahi,23,,False
 manzoor_bashir,منظور,Manzoor,,,karam_elahi,23,,False
 shabbir_ke,شبیر,Shabbir,,,karam_elahi,23,,False
 abdul_jabbar_mg,عبد الجبار,Abdul Jabbar,,,abdullah_mg,22,گورکی سے اولی,False
-hanif,حنیف,Hanif,,,abdul_jabbar_mg,23,,False
-saeed_aj,سعید,Saeed,,,abdul_jabbar_mg,23,,False
-wahid,وحید,Wahid,,,abdul_jabbar_mg,23,,False
-hafiz_aj,حفیظ,Hafiz,,,abdul_jabbar_mg,23,,False
 zumurd,زمرد,Zumurd,,,abdul_jabbar_mg,23,,False
 zafar_iqbal,ظفر اقبال,Zafar Iqbal,,,abdul_jabbar_mg,23,,False
 firoz_din,فیروز دین,Firoz Din,,,muhammad_gul,21,,False
 muhammad_yusuf_fd,محمد یوسف,Muhammad Yusuf,,,firoz_din,22,,False
+hanif,حنیف,Hanif,,,muhammad_yusuf_fd,23,,False
+saeed_aj,سعید,Saeed,,,muhammad_yusuf_fd,23,,False
+wahid,وحید,Wahid,,,muhammad_yusuf_fd,23,,False
+hafiz_aj,حفیظ,Hafiz,,,muhammad_yusuf_fd,23,,False
 mabban,حیال,Hayal,,,badal_jaral,6,,False
 malik_muhammad_mehr,ملک محمد مہر,Malik Muhammad Mehr,,,karam_ali,3,,False
